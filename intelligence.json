@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-11-28T11:42:25+00:00",
+  "generated_at": "2026-11-29T11:54:05+00:00",
   "reports": [
+    {
+      "id": "e865b2a914ff09",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "Week 48 · 2026",
+      "published_at": "2026-11-28T15:41:47+00:00",
+      "headline": "PM urges Kamonyi residents to make tree planting a legacy| The New Times",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "The New Times",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmh2QjFHbG1KbzgyTnZmakZqUG5QWmRtSndCX05LbkxJZDdXNVBmWDQzV1Y0c3NnVnpra0wyRXFXbzc1cy1DT01wWEtzQ0ktVmpBa3NkLTlTSENyTVNFN1JnZkFUSHpOYXFkNm1ObXhFbXFhVlJhR09Ndm5jOEwwV1VXNjhfclR1bXJ1Tk9zRG9nd2RleDFzR093ck5sMFhkYnNmcHQ0TkhOQ09JRDliSzZmMmt3SlNmSlJr0gG7AUFVX3lxTE1maHZCMUdsbUpvODJOdmZqRmpQblBaZG1Kd0JfTktuTElkN1c1UGZYNDNXVjRzc2dWemtrTDJFcVdvNzVzLUNPTXBYS3NDSS1WakFrc2QtOVNIQ3JNU0U3UmdmQVRIek5hcWQ2bU5teEVtcWFWUmFHT012bmM4TDBXVVc2OF9yVHVtcnVOT3NEb2d3ZGV4MXNHT3dyTmwwWGRic2ZwdDROSE5DT0lEOWJLNmYya3dKU2ZKUms?oc=5"
+    },
     {
       "id": "6333d833647fda",
       "cadence": "weekly",
@@ -84,6 +99,21 @@
       "pestel": [
         "Technological"
       ]
+    },
+    {
+      "id": "04c13d38ecd611",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Agri-Products & Agro-Processing",
+      "segment": "agro-processing",
+      "date": "Week 48 · 2026",
+      "published_at": "2026-11-26T19:00:00+00:00",
+      "headline": "Shetkari Samruddhi Project Inaugurates Maize Dryer Unit at Dhotra to Strengthen FPO-Led Post-Harvest Services",
+      "summary": "This development affects the agri-products & agro-processing value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "India's News.Net",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObFY4eU01T1lLUG9MRWJJUy1rOFJiX1hSWUV1aVFMUWVmclhsVDkyam1SSDFGaExZSTdESl90VGhqSC1wWjJfb2pjY3dwb0ozUUQ4dW9aNHJUbmtOVGZjUU91YkdYTDZoMUYwWW5VSW1qWFFVaE1iaGxSQXJfemltWmNjQy1YZXZ1OHdhX2ZHZC1DLTdBVUlMUXROUTVURmRNWFloeldQMmlySFVaRDlCVFYyejVKYkd4SHNWd0tmdmtJRnZid0p1cUVid0ZveWExZ1pPaFE2em9LNGJqenFKQURIbFBoZw?oc=5"
     },
     {
       "id": "0e16227b3e807b",
@@ -1365,39 +1395,6 @@
       "signal": "Compare the funding structure with project maturity, contracted demand and expected cash-flow timing.",
       "source": "Business News Nigeria",
       "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYUZtWnA0b1o4bkctODNlenRPQnBWaEl4OWF5NElnRXVhMGJaN1VGQ2FlUGxNV3ZJdDRTOFhCMGduNmR5RDhhcWstY3JVcWo3end4alZ2ZVk0ajREZXNHQ0FsS2RZLUxUUzlMNXNxaEtnZVFNZU8xODJBd2Q4RmpHb0lVcGp0c2hPTFV3VEkzbDk4WXRxSzBMYnZ3eHZ0XzdxQnFrNzln?oc=5"
-    },
-    {
-      "id": "cbb6d37f71ce78",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Agri-Products & Agro-Processing",
-      "segment": "agro-processing",
-      "date": "Week 45 · 2026",
-      "published_at": "2026-11-04T20:41:37+00:00",
-      "headline": "Gombe seeks Czech investment to expand agro-processing and manufacturing",
-      "summary": "This development affects the agri-products & agro-processing value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Traders Union",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaWRxZ3JyaGtnbTVyYzJpdWtxQVpqZy1iQUtONHJTY2c0b3hjNGdVWnBQWmVIOHRPekhyWVpSdWxnTEh4SmswSDBLZUJmQWYwVHBZQWxLOHNCYlRzelg4QllzWHdOWjJWYTJWSkNLOWRjdkNQMEhsSkI2blZNS2xJRXhFWXU4bThDMGQ4Y0xvckRTN3FnNVZlRmQ1R285TEtaRFFZ?oc=5",
-      "pestel": [
-        "Economic"
-      ]
-    },
-    {
-      "id": "d2d8a9c6533c78",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Agri-Products & Agro-Processing",
-      "segment": "agro-processing",
-      "date": "Week 45 · 2026",
-      "published_at": "2026-11-04T13:20:59+00:00",
-      "headline": "Dhanuka Agritech reports 9.91% revenue growth in Q2 FY27",
-      "summary": "This development affects the agri-products & agro-processing value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "InvestyWise",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTDBwZjFyS0IwVmVOTGF4Zk5jTm9lU0VQRmpvbFpvbGpWdnY4QVc2NHYxMWZEdVV0V25oMFE2RS1zNktibkJqc0VTazdSZlEwd20tOUdTRFdIWXA2aWwyd2o0SXYtb1NXT3J3ci10RXo1TDFETk1QR0p1Q3Y0eVJGcDhfSlhoOXB2a09hU0ZzQjdJRlZNamdQQzFuWWdQZw?oc=5"
     }
   ]
 }
