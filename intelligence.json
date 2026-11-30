@@ -1,6 +1,39 @@
 {
-  "generated_at": "2026-11-29T11:54:05+00:00",
+  "generated_at": "2026-11-30T13:36:09+00:00",
   "reports": [
+    {
+      "id": "d2f1feded0560a",
+      "cadence": "daily",
+      "theme": "capital",
+      "geography": "India",
+      "sector": "Agri-Products & Agro-Processing",
+      "segment": "agro-processing",
+      "date": "30 Nov 2026",
+      "published_at": "2026-11-30T10:52:54+00:00",
+      "headline": "7 Agritech Companies in India: Founders, Funding & Business Models",
+      "summary": "This development affects the agri-products & agro-processing value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Compare the funding structure with project maturity, contracted demand and expected cash-flow timing.",
+      "source": "Business Outreach Magazine",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TTE8zdmloNXRraXpfbGl0bnBfVVRvUWxqMXNRUXBfSlpIUTRTcjVRejIwSXdMR0JrekJxWGV3bTB4YU5kRnEwbHl5OC1ZRnpuOWhUdVllcGFTSVE5WnFYTUZmNlJ1cUxYcDN4MA?oc=5"
+    },
+    {
+      "id": "0b792f9db220bb",
+      "cadence": "daily",
+      "theme": "deals",
+      "geography": "Rest of World",
+      "sector": "Biochar & Activated Carbon",
+      "segment": "biochar",
+      "date": "28 Nov 2026",
+      "published_at": "2026-11-28T18:33:13+00:00",
+      "headline": "ABII Expands Indonesia Biochar Carbon Removal Partnerships",
+      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Track counterparties, valuation signals and local market-access advantages created by the transaction.",
+      "source": "Wisevoter",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUVI0dnpXa2dOSmNsNUZlTm1PWTFkMERtRTVSNXZNQU40WTF2anpuckV5TXFHSGttMnA3SzFSZUtKNm1LVWs0WmNCdTNUUkZCSmlYOE54NG40UzIwWWdFSE44RWlLYXlPWk56aU1aVjRWa285aTlsMWJMYW5ZS3RIcGwzNnJFdUI2Nzd1amQ5UHJNZ0E1Nmc?oc=5",
+      "pestel": [
+        "Environmental"
+      ]
+    },
     {
       "id": "e865b2a914ff09",
       "cadence": "weekly",
@@ -80,24 +113,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUZMQmJpTGYtVEZtYlhuak1sVEVRQTlwM1BMYnloSU1DeFhlQzhKNUd5dTNSMFpXUHZhcmxNWDczSVhHLTdoZjNicE0ybDhuQl9QYkFpQ3FEVDVxdU9PMEg2OVZTek5XamtVOXpieUFWMzdSdW94TFlIaXZYcVg3VV8xZ2VjY1JfX0hfMDJBampheGxRazlYOERlNUxDcmZoOWE5bjZFN3VyMHE4S0tnamxMOVRIcW00MXg00gHDAUFVX3lxTFBVVTFTX1BNS0hlNFlLSGphdXBlTXVWdmtrTmMzSmJRa2tCTDVUWUpaLVJHODRucnRUcjVsemNVblR4UFU1YW5aY2Z4alJMNnZGTkg0MV96eUJ1bVVxampTcjRFOGZkMUdsYWx4aEdLVV9MM29QZ0xrZU9ib3laX0tJLTZlY25YeUhvNUhwT09UWUFrTDd1bFRGSHV3YmRNblBESVdXLWFuT3FuRnZEeldTclVFSE1paENKR0lVOTBhOG9Paw?oc=5",
       "pestel": [
         "Environmental"
-      ]
-    },
-    {
-      "id": "0504b34b68ef06",
-      "cadence": "daily",
-      "theme": "innovation",
-      "geography": "India",
-      "sector": "Bio-Based Materials",
-      "segment": "bbm",
-      "date": "27 Nov 2026",
-      "published_at": "2026-11-27T02:05:27+00:00",
-      "headline": "Arkema honored at 12th France China Committee Innovation Awards for bio-based materials and adhesives",
-      "summary": "This development affects the bio-based materials value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Assess field performance, unit economics and the route from pilot deployment to repeatable commercial scale.",
-      "source": "Indian Chemical News",
-      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMGxJMWs5S0g2R2ZaSW0zM0ZEV3Bmc0MwMktoNmVuVWlNd1NUTk8ybXVXM1hraURQX0NXMFItTDRMMnJ0Q2ZWSEhGRndydU5SUmNMS3Z0WjRoZmgta2tHM2lETmJXMXZaN2hZZlV2M1RXcGRhM3VhRGVHdUotc1plYk5qQklrZl9XVE94U2dMaUhBRnlpVXB2SHZvVlI2TGtJYk9HeHpJVmtiZEpwNnlPWDBnQ21md1FxaWlfR3FuUi1xTWdPZFhZcW5ucFdSaGJNU0V5c2xFOGVOX3BSZlHSAeQBQVVfeXFMT0FIa0VRV0FSc3NUY3Nhd2dPVG95QXZkVHBacXhVRTdpTGIzLUxUdW5JeXBzVjZiYVh3R2o1aS1NRGN6amdJdzJPZjlpcGZpUFBjUnJ2b0ZYc3ljU01NNktqR2NqNXlxeGFaOXJtS3h6eVkxNjRqWnY4ZnZGQ0Zodm5yTmxIWjNaNUF4T3hLSkMyblMydlM3VG5PM2dVMzdIX1dpT3lBSnR2NmJOakpKUUlZNU8ySTYtZlM3RWE2UUFPRlNSVmNicGNhcWVjclVuX2ZJZEFfazlwUXFtSm5lRVo1am51?oc=5",
-      "pestel": [
-        "Technological"
       ]
     },
     {
@@ -1380,21 +1395,6 @@
       "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
       "source": "Multibagg AI",
       "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZE9GNFo4NGh3MTRhb1dkMGdpZGRUcEkzX3gtNHZ0WVFCNjY3ejk4d29HZ1pDTGd2R3U2amtoWXhHWXI2VllXNXhOTHIzODVNaWdYcmFyVVdMcUpScmwwdzNLTVVUWXpnVk1GOXlqTGVLaDRmelM3UmROZENfZU1FV25sRzU5ZFJhN3UtaUhLd0JiRFJBajFiUXRCS3NrV3RQRU9kSjRyczA4cW9UUHdYc3NHNUVwT2xjOVE?oc=5"
-    },
-    {
-      "id": "196b39288c85bc",
-      "cadence": "daily",
-      "theme": "capital",
-      "geography": "Rest of World",
-      "sector": "Agri-Products & Agro-Processing",
-      "segment": "agro-processing",
-      "date": "04 Nov 2026",
-      "published_at": "2026-11-04T21:19:22+00:00",
-      "headline": "Gombe woos Czech investors to expand agro-processing, manufacturing",
-      "summary": "This development affects the agri-products & agro-processing value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Compare the funding structure with project maturity, contracted demand and expected cash-flow timing.",
-      "source": "Business News Nigeria",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYUZtWnA0b1o4bkctODNlenRPQnBWaEl4OWF5NElnRXVhMGJaN1VGQ2FlUGxNV3ZJdDRTOFhCMGduNmR5RDhhcWstY3JVcWo3end4alZ2ZVk0ajREZXNHQ0FsS2RZLUxUUzlMNXNxaEtnZVFNZU8xODJBd2Q4RmpHb0lVcGp0c2hPTFV3VEkzbDk4WXRxSzBMYnZ3eHZ0XzdxQnFrNzln?oc=5"
     }
   ]
 }
