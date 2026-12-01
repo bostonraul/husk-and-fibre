@@ -515,6 +515,34 @@
   .story-action{display:grid;place-items:center;align-self:center;width:38px;height:38px;border:1px solid var(--line);border-radius:50%;background:transparent;cursor:pointer;transition:.2s;}
   .story-row:hover .story-action{background:var(--forest);color:var(--white);border-color:var(--forest);}
   .empty-state{padding:60px 20px;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:16px;}
+  .series-rail{
+    margin:8px 0 28px;padding:22px 22px 18px;background:var(--card);
+    border:1px solid var(--line);border-radius:18px;
+  }
+  .series-rail-head{
+    display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:16px;
+  }
+  .series-rail-head h3{font-size:1.35rem;letter-spacing:-.02em;}
+  .series-rail-head p{margin:6px 0 0;color:var(--ink-soft);font-size:.9rem;max-width:640px;}
+  .series-rail-link{
+    appearance:none;border:0;background:var(--paper-deep);color:var(--forest-deep);
+    font:600 .75rem/1 'Instrument Sans',sans-serif;padding:9px 14px;border-radius:999px;cursor:pointer;
+  }
+  .series-track{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin;}
+  .series-card{
+    flex:0 0 188px;padding:0;border:0;background:transparent;text-align:left;cursor:pointer;color:inherit;
+  }
+  .series-card video,.series-card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:#111;}
+  .series-ep{
+    display:block;margin:8px 0 4px;font:500 .62rem/1 'DM Mono',monospace;
+    letter-spacing:.08em;text-transform:uppercase;color:var(--forest);
+  }
+  .series-card strong{display:block;font-size:.86rem;line-height:1.25;font-weight:600;}
+  .series-nav{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 8px;}
+  .series-nav button{
+    appearance:none;border:1px solid var(--line);background:var(--white);color:var(--ink);
+    border-radius:999px;padding:8px 12px;font:500 .78rem/1 'Instrument Sans',sans-serif;cursor:pointer;
+  }
 
   .detail-overlay{padding:0;background:rgba(58,42,36,.62);backdrop-filter:blur(8px);}
   .detail-overlay.open{display:flex;align-items:flex-start;}
@@ -778,6 +806,7 @@
       </div>
     </div>
     <section id="featured-slot"></section>
+    <section id="series-slot" class="series-rail" hidden></section>
     <div class="utility-row">
       <div class="feed-title-wrap">
         <h3>Material signals</h3>
@@ -976,12 +1005,14 @@ function potentialDots(score){
   return out;
 }
 
+const CARBON_SERIES_ID = "carbon-credit-school";
 const MATERIAL_LABELS = {
   "All": "All",
   "Grass / Straw": "Straw",
   "Palm / Grass": "Palm & grass",
   "Policy / Cross-material": "Policy",
-  "Palm (Areca)": "Areca"
+  "Palm (Areca)": "Areca",
+  "Carbon credits": "Carbon credits"
 };
 
 function materialLabel(name){
@@ -1008,19 +1039,77 @@ function renderFilters(){
   });
 }
 
+function carbonSeriesStories(){
+  return DATA.stories
+    .filter(s => s.series_id === CARBON_SERIES_ID)
+    .sort((a,b) => (a.episode || 0) - (b.episode || 0));
+}
+
 function filteredStories(){
   const query = searchQuery.toLowerCase();
-  const list = DATA.stories.filter(s =>
-    (activeFilter === "All" || s.material === activeFilter) &&
-    (!query || [s.headline,s.dek,s.material,s.region].some(value => String(value || "").toLowerCase().includes(query)))
-  );
+  const list = DATA.stories.filter(s => {
+    const inSeries = s.series_id === CARBON_SERIES_ID;
+    if(activeFilter === "All" && inSeries && !query) return false;
+    if(activeFilter !== "All" && s.material !== activeFilter) return false;
+    if(!query) return true;
+    return [s.headline,s.dek,s.material,s.region,s.series_title,s.episode_label].some(value => String(value || "").toLowerCase().includes(query));
+  });
+  if(activeFilter === "Carbon credits"){
+    return [...list].sort((a,b) => (a.episode || 99) - (b.episode || 99) || b.potential_score - a.potential_score);
+  }
   return [...list].sort((a,b) => sortMode === "material"
     ? a.material.localeCompare(b.material) || b.potential_score - a.potential_score
     : b.potential_score - a.potential_score);
 }
 
+function renderSeriesRail(){
+  const slot = document.getElementById('series-slot');
+  const episodes = carbonSeriesStories();
+  const show = (activeFilter === "All" || activeFilter === "Carbon credits") && !searchQuery && episodes.length;
+  if(!show){
+    slot.hidden = true;
+    slot.innerHTML = "";
+    return;
+  }
+  slot.hidden = false;
+  slot.innerHTML = `
+    <div class="series-rail-head">
+      <div>
+        <span class="eyebrow-tag">Curriculum · 9 episodes</span>
+        <h3>Carbon credit school</h3>
+        <p>A sequence from the tonne to a working carbon business, placed here so agro-material operators can read the market without mixing it into every husk-and-fibre card.</p>
+      </div>
+      <button class="series-rail-link" type="button" data-open-series="1">Open series</button>
+    </div>
+    <div class="series-track">
+      ${episodes.map(s => `
+        <button class="series-card" type="button" data-id="${escapeHTML(s.id)}">
+          ${safeMediaPath(s.video) ? `<video src="${safeMediaPath(s.video)}" muted loop playsinline preload="metadata"></video>` : ""}
+          <span class="series-ep">${escapeHTML(s.episode_label)}</span>
+          <strong>${escapeHTML(s.headline)}</strong>
+        </button>
+      `).join("")}
+    </div>`;
+  slot.querySelector('[data-open-series]').addEventListener('click', ()=>{
+    activeFilter = "Carbon credits";
+    renderFilters();
+    renderDashboard();
+    document.getElementById('featured-slot').scrollIntoView({behavior:"smooth", block:"start"});
+  });
+  slot.querySelectorAll('[data-id]').forEach(el=>{
+    el.addEventListener('click', ()=>openDetail(el.dataset.id));
+  });
+  slot.querySelectorAll('video').forEach(vid=>{
+    vid.addEventListener('mouseenter',()=>vid.play());
+    vid.addEventListener('mouseleave',()=>{vid.pause();vid.currentTime=0;});
+  });
+}
+
 function renderFeatured(){
-  const top = filteredStories()[0];
+  const list = filteredStories();
+  const top = activeFilter === "Carbon credits"
+    ? (carbonSeriesStories()[0] || list[0])
+    : list[0];
   const slot = document.getElementById('featured-slot');
   if(!top){
     slot.innerHTML = "";
@@ -1030,7 +1119,7 @@ function renderFeatured(){
   <div class="featured">
     <div class="featured-media">${videoTag(top)}</div>
     <div class="featured-copy">
-      <span class="eyebrow-tag">Lead signal · ${escapeHTML(top.material)}</span>
+      <span class="eyebrow-tag">${top.episode_label ? escapeHTML(top.episode_label) + " · " : "Lead signal · "}${escapeHTML(top.material)}</span>
       <h2>${escapeHTML(top.headline)}</h2>
       <p class="dek">${escapeHTML(top.dek)}</p>
       <button class="read-more" data-id="${escapeHTML(top.id)}">Open intelligence brief <span aria-hidden="true">↗</span></button>
@@ -1062,7 +1151,7 @@ function renderFeed(){
           : `<img src="${safeImageUrl(s.image) || "images/editorial-fallback.svg"}" alt="${escapeHTML(s.image_alt || s.headline)}" loading="lazy">`}
       </button>
       <div class="story-body">
-        <span class="material-tag">${escapeHTML(s.material)}</span>
+        <span class="material-tag">${escapeHTML(s.episode_label ? s.episode_label + " · " + s.material : s.material)}</span>
         <h4><button class="story-title-button" data-id="${escapeHTML(s.id)}">${escapeHTML(s.headline)}</button></h4>
         <div class="dek">${escapeHTML(s.dek)}</div>
         <div class="story-meta">
@@ -1085,6 +1174,7 @@ function renderFeed(){
 
 function renderDashboard(){
   renderFeatured();
+  renderSeriesRail();
   renderFeed();
 }
 
@@ -1116,12 +1206,35 @@ function openDetail(id){
     <div class="source-links">
       ${(s.sources || []).map(src=>`<a href="${safeSourceUrl(src.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(src.name)} ↗</a>`).join('')}
     </div>
+    ${s.series_id === CARBON_SERIES_ID ? seriesNavHtml(s) : ""}
   `;
   const overlay = document.getElementById('detail-overlay');
   overlay.classList.add('open');
   overlay.setAttribute('aria-hidden','false');
   document.body.classList.add('modal-open');
   document.querySelector('.detail-panel').focus();
+  body.querySelectorAll('.series-nav [data-id]').forEach(el=>{
+    el.addEventListener('click', ()=>openDetail(el.dataset.id));
+  });
+  body.querySelector('[data-open-series]')?.addEventListener('click', ()=>{
+    closeDetail();
+    activeFilter = "Carbon credits";
+    renderFilters();
+    renderDashboard();
+  });
+}
+
+function seriesNavHtml(current){
+  const episodes = carbonSeriesStories();
+  const index = episodes.findIndex(item => item.id === current.id);
+  const prev = index > 0 ? episodes[index - 1] : null;
+  const next = index >= 0 && index < episodes.length - 1 ? episodes[index + 1] : null;
+  return `
+    <div class="series-nav">
+      ${prev ? `<button type="button" data-id="${escapeHTML(prev.id)}">← ${escapeHTML(prev.episode_label)}</button>` : ""}
+      <button type="button" data-open-series="1">All 9 episodes</button>
+      ${next ? `<button type="button" data-id="${escapeHTML(next.id)}">${escapeHTML(next.episode_label)} →</button>` : ""}
+    </div>`;
 }
 
 function closeDetail(){

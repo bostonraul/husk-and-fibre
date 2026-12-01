@@ -324,6 +324,222 @@
       "image_alt": "The Stamp That Changed Everything: How Forest Certification Is Transforming Smallholder Livelihoods in India"
     },
     {
+      "id": "carbon-ep01-tonne-to-trade",
+      "material": "Carbon credits",
+      "region": "Global",
+      "headline": "A carbon credit starts as a tonne, then has to become a trade",
+      "dek": "The series opens on the unit of account: how an avoided or removed tonne of CO2 is measured, certified and sold.",
+      "potential_score": 4,
+      "potential_label": "High — literacy for every bio-economy project",
+      "capital_note": "Low to learn; high if you originate credits",
+      "video": "videos/carbon-ep01-tonne-to-trade.mp4",
+      "video_caption": "Episode 01: from a physical tonne to a tradable carbon credit",
+      "body": "The uploaded explainer starts where most agro-waste conversations skip ahead: a credit is not a green story, it is a tonne that can be evidenced, registered and contracted. Until the reduction or removal is measured against a methodology, it cannot be sold to a compliance or voluntary buyer. For husk, residue and land-based businesses, this episode is the vocabulary layer — volume, vintage, registry and offtake — before any plant or plantation is pitched as a climate asset.",
+      "why_it_matters": "Without this unit of account, a farm or waste project cannot price, finance or defend a carbon claim.",
+      "series_id": "carbon-credit-school",
+      "series_title": "Carbon credit school",
+      "episode": 1,
+      "episode_label": "Ep 01",
+      "sources": [
+        {
+          "name": "Watch uploaded brief",
+          "url": "videos/carbon-ep01-tonne-to-trade.mp4"
+        }
+      ]
+    },
+    {
+      "id": "carbon-ep02-green-not-credit",
+      "material": "Carbon credits",
+      "region": "Global",
+      "headline": "Being green is not the same as holding a carbon credit",
+      "dek": "Marketing claims, avoided emissions and a registered credit are three different things, and buyers pay for only one of them.",
+      "potential_score": 3,
+      "potential_label": "Moderate — avoids a costly category error",
+      "capital_note": "Low: verification before you sell a claim",
+      "video": "videos/carbon-ep02-green-not-credit.mp4",
+      "video_caption": "Episode 02: why a green product is not automatically a carbon credit",
+      "body": "The clip draws a hard line between sustainability marketing and a credit that can be retired. Compostable packaging, lower process emissions or a regenerative farm practice can be real, and still not be additional, measurable or exclusive enough to issue a tonne. Selling the same climate benefit twice — once as a product story and once as a credit — is how projects lose buyers. The commercial catch is sequencing: decide whether the climate value sits in the product price or in a credit offtake, not both by default.",
+      "why_it_matters": "This is the filter that stops agro-material brands from promising a carbon income they cannot deliver.",
+      "series_id": "carbon-credit-school",
+      "series_title": "Carbon credit school",
+      "episode": 2,
+      "episode_label": "Ep 02",
+      "sources": [
+        {
+          "name": "Watch uploaded brief",
+          "url": "videos/carbon-ep02-green-not-credit.mp4"
+        }
+      ]
+    },
+    {
+      "id": "carbon-ep03-premium-credit",
+      "material": "Carbon credits",
+      "region": "Global",
+      "headline": "Credit quality is what sets the price, not the story around the project",
+      "dek": "Additionality, permanence, leakage and registry standards are why some tonnes sell at a premium and others barely move.",
+      "potential_score": 3,
+      "potential_label": "Moderate — price depends on integrity",
+      "capital_note": "Mid: MRV, audits and registry fees",
+      "video": "videos/carbon-ep03-premium-credit.mp4",
+      "video_caption": "Episode 03: what makes a carbon credit worth a premium",
+      "body": "The explainer treats price as a quality problem. Buyers now discount tonnes that cannot show additionality, a durable removal, conservative baselines or a credible registry. That is why two farm projects with similar acreage can land at very different prices. For originators in India and similar markets, the spend that matters is monitoring, reporting and verification — not a better pitch deck. Weak credits still exist; they just do not clear into serious offtake.",
+      "why_it_matters": "Premium pricing follows integrity of the tonne, which is the only leverage most small originators have.",
+      "series_id": "carbon-credit-school",
+      "series_title": "Carbon credit school",
+      "episode": 3,
+      "episode_label": "Ep 03",
+      "sources": [
+        {
+          "name": "Watch uploaded brief",
+          "url": "videos/carbon-ep03-premium-credit.mp4"
+        }
+      ]
+    },
+    {
+      "id": "carbon-ep04-farms-and-land",
+      "material": "Carbon credits",
+      "region": "Global",
+      "headline": "Farms and land-use change are where agro-businesses actually meet carbon markets",
+      "dek": "Soil carbon, trees, avoided burning and better agronomy can generate credits, but only with measurement that survives a buyer audit.",
+      "potential_score": 4,
+      "potential_label": "High — closest to Husk & Fibre supply chains",
+      "capital_note": "Mid: soil and forest MRV plus farmer aggregation",
+      "video": "videos/carbon-ep04-farms-and-land.mp4",
+      "video_caption": "Episode 04: farm and land-use routes into carbon markets",
+      "body": "This is the episode that sits on the same map as coconut, banana, straw and tree crops. Soil carbon, agroforestry, avoided residue burning and land restoration can all theoretically issue credits, but the bottleneck is aggregating small plots and proving the change. A collection network that already gathers husk or stems is halfway to a carbon project — the missing piece is a methodology and field data, not another product SKU. The risk is overselling soil carbon before the measurement stack is in place.",
+      "why_it_matters": "Land-based credits are the most direct carbon overlay on the material businesses this site already tracks.",
+      "series_id": "carbon-credit-school",
+      "series_title": "Carbon credit school",
+      "episode": 4,
+      "episode_label": "Ep 04",
+      "sources": [
+        {
+          "name": "Watch uploaded brief",
+          "url": "videos/carbon-ep04-farms-and-land.mp4"
+        }
+      ]
+    },
+    {
+      "id": "carbon-ep05-waste-to-fuel",
+      "material": "Carbon credits",
+      "region": "Global",
+      "headline": "Agricultural waste can be a fuel business and a carbon project at the same time",
+      "dek": "Turning husk, residue or biogas into energy creates a second revenue line if the avoided methane or fossil substitution is certified.",
+      "potential_score": 4,
+      "potential_label": "High — residue-to-energy with a credit overlay",
+      "capital_note": "Mid-high: conversion equipment plus monitoring",
+      "video": "videos/carbon-ep05-waste-to-fuel.mp4",
+      "video_caption": "Episode 05: waste-to-fuel pathways that can also issue credits",
+      "body": "The uploaded brief looks at residue as energy: biogas, densified fuel, pyrolysis and similar routes that keep biomass out of open burning or landfill. Those projects already match the husk-and-fibre thesis — a waste stream with a buyer. The carbon layer is extra cashflow if methane avoidance or fossil displacement is certified rather than merely claimed. Capital still goes into the plant first; the credit is a contracted offtake on top of fuel or heat sales, not a substitute for a real customer.",
+      "why_it_matters": "This is the carbon angle most relevant to processors sitting on husk, shells, stems and other residues.",
+      "series_id": "carbon-credit-school",
+      "series_title": "Carbon credit school",
+      "episode": 5,
+      "episode_label": "Ep 05",
+      "sources": [
+        {
+          "name": "Watch uploaded brief",
+          "url": "videos/carbon-ep05-waste-to-fuel.mp4"
+        }
+      ]
+    },
+    {
+      "id": "carbon-ep06-sun-wind-wheels",
+      "material": "Carbon credits",
+      "region": "Global",
+      "headline": "Power and transport credits sit next to farm projects, not instead of them",
+      "dek": "Renewables and cleaner mobility are liquid credit categories, useful as a price benchmark for anyone originating agro-credits.",
+      "potential_score": 3,
+      "potential_label": "Moderate — market context, not a farm product",
+      "capital_note": "High for generation assets; use as a price comparator",
+      "video": "videos/carbon-ep06-sun-wind-wheels.mp4",
+      "video_caption": "Episode 06: how energy and transport credits set the wider market",
+      "body": "Sun, wind and mobility projects dominate much of the public carbon conversation because they are easier to meter than soil. For an agro-material business the value of this episode is context: those categories set buyer expectations on price, contract length and audit quality. They are not a reason to abandon residue or land projects, but they explain why a farm credit has to be tighter to compete. Treat this as market intelligence, not a prompt to build a solar park.",
+      "why_it_matters": "Energy-market credits are the benchmark against which land and waste tonnes will be judged.",
+      "series_id": "carbon-credit-school",
+      "series_title": "Carbon credit school",
+      "episode": 6,
+      "episode_label": "Ep 06",
+      "sources": [
+        {
+          "name": "Watch uploaded brief",
+          "url": "videos/carbon-ep06-sun-wind-wheels.mp4"
+        }
+      ]
+    },
+    {
+      "id": "carbon-ep07-cities-as-assets",
+      "material": "Carbon credits",
+      "region": "Global",
+      "headline": "Cities are learning to treat waste, heat and mobility as carbon inventory",
+      "dek": "Urban projects show how municipal waste and energy systems get packaged for buyers — a parallel to rural residue aggregation.",
+      "potential_score": 3,
+      "potential_label": "Moderate — demand signal from cities",
+      "capital_note": "High: municipal partnerships and city-scale MRV",
+      "video": "videos/carbon-ep07-cities-as-assets.mp4",
+      "video_caption": "Episode 07: urban waste and infrastructure as carbon assets",
+      "body": "The clip treats a city as a balance sheet of waste, heat and movement that can be measured. That packaging logic — many small sources, one contracted offtake — is the same problem rural aggregators face with husk and straw. Municipal buyers and city climate plans also pull demand for bio-based materials and waste-to-energy, so the episode is a demand signal as much as a project type. It is not a rural playbook to copy wholesale.",
+      "why_it_matters": "City carbon programmes are a buyer and policy signal for residue and bio-material suppliers.",
+      "series_id": "carbon-credit-school",
+      "series_title": "Carbon credit school",
+      "episode": 7,
+      "episode_label": "Ep 07",
+      "sources": [
+        {
+          "name": "Watch uploaded brief",
+          "url": "videos/carbon-ep07-cities-as-assets.mp4"
+        }
+      ]
+    },
+    {
+      "id": "carbon-ep08-beyond-carbon",
+      "material": "Carbon credits",
+      "region": "Global",
+      "headline": "Buyers increasingly pay for more than the tonne",
+      "dek": "Biodiversity, livelihoods and water co-benefits are becoming part of how a credit is priced and whether it clears.",
+      "potential_score": 3,
+      "potential_label": "Moderate — premium for stacked outcomes",
+      "capital_note": "Mid: extra monitoring for co-benefits",
+      "video": "videos/carbon-ep08-beyond-carbon.mp4",
+      "video_caption": "Episode 08: co-benefits that sit around the carbon tonne",
+      "body": "Beyond the tonne, serious buyers now ask what else the project does for soil, water, biodiversity and the people supplying biomass. That stacked outcome is already implicit in many husk-and-fibre businesses: farmer income, avoided burning, a material that replaces plastic. The commercial catch is that co-benefits only lift price if they are evidenced, not listed as adjectives. This episode is how to talk about those extras without turning the credit into a vague ESG story.",
+      "why_it_matters": "Co-benefits are how agro-waste projects can earn a premium over generic energy credits.",
+      "series_id": "carbon-credit-school",
+      "series_title": "Carbon credit school",
+      "episode": 8,
+      "episode_label": "Ep 08",
+      "sources": [
+        {
+          "name": "Watch uploaded brief",
+          "url": "videos/carbon-ep08-beyond-carbon.mp4"
+        }
+      ]
+    },
+    {
+      "id": "carbon-ep09-carbon-business",
+      "material": "Carbon credits",
+      "region": "Global",
+      "headline": "A carbon business is a measurement and contracting company, not a climate slogan",
+      "dek": "The closing episode walks the commercial stack: baseline, methodology, registry, offtake and who actually gets paid.",
+      "potential_score": 4,
+      "potential_label": "High — the operating model",
+      "capital_note": "Mid: origination team, legal and MRV systems",
+      "video": "videos/carbon-ep09-carbon-business.mp4",
+      "video_caption": "Episode 09: how a carbon credit business is actually built",
+      "body": "The series ends on the firm, not the science. Building a carbon business means choosing a methodology, paying for audits, holding a registry account and selling to a named offtaker — then sharing revenue with the farms or plants that created the tonne. That is closer to a trading-and-compliance operation than to a materials startup, which is why many processors should partner rather than originate alone. Watch this episode as the checklist before anyone on this site adds 'carbon credits' as a second product line.",
+      "why_it_matters": "The bottleneck is origination infrastructure, which decides whether a residue project ever gets paid for its tonnes.",
+      "series_id": "carbon-credit-school",
+      "series_title": "Carbon credit school",
+      "episode": 9,
+      "episode_label": "Ep 09",
+      "sources": [
+        {
+          "name": "Watch uploaded brief",
+          "url": "videos/carbon-ep09-carbon-business.mp4"
+        }
+      ]
+    },
+    {
       "id": "neem-oil-manufacturing-india",
       "material": "Neem",
       "region": "India",
