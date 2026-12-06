@@ -1,6 +1,43 @@
 {
-  "generated_at": "2026-12-05T11:55:06+00:00",
+  "generated_at": "2026-12-06T11:51:40+00:00",
   "reports": [
+    {
+      "id": "24f88a00da09a2",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 49 · 2026",
+      "published_at": "2026-12-05T21:52:36+00:00",
+      "headline": "Nestlé Expands Regenerative Agriculture Programme To 20,000 Farmers",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "News Agency of Nigeria",
+      "source_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBIenhrVHRlcWVpb241ZERmWTROM1BWNDhxQ09BMG90b0hYNEVoWGItazhvU1k0Q2FnaHRnZ2MteG5uRG8?oc=5",
+      "pestel": [
+        "Social"
+      ]
+    },
+    {
+      "id": "a0237d40d6cf91",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 49 · 2026",
+      "published_at": "2026-12-05T10:15:21+00:00",
+      "headline": "Beyond MSP: Soil Health is the Real Income Guarantee for India’s Farmers",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "RuralVoice",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZU5vcDUxZDlnUjdCY3p6eDh3Q3hTMVN6UGw4WUJKbEtVTGhRUnpuQktwWjI4MkIzNUtpOTNUVUtUd09GU1pLVmVXVXlrUTlZTEZGa2RoRHJjNDhVdlhBMnZ3bFNibW5BQ3R2aklENDI4cmtTSUZFNzVIcy01RElSNmh4SkNXbDZXV3hpMmdLaTlYcDJKbjFHMi1PVkN4NGFSNXR4Ujd5UDI0TTdEQm1oYlVB0gGyAUFVX3lxTE1lTm9wNTFkOWdSN0Jjenp4OHdDeFMxU3pQbDhZQkpsS1VMaFFSem5CS3BaMjgyQjM1S2k5M1RVS1R3T0ZTWktWZVdVeWtROVlMRkZrZGhEcmM0OFV2WEEydndsU2JtbkFDdHZqSUQ0Mjhya1NJRkU3NUhzLTVESVI2aHhKQ1dsNldXeGkyZ0tpOVhwMkpuMUcyLU9WQ3g0YVI1dHhSN3lQMjRNN0RCbWhiVUE?oc=5",
+      "pestel": [
+        "Social",
+        "Environmental"
+      ]
+    },
     {
       "id": "872c7160736c04",
       "cadence": "weekly",
@@ -135,6 +172,24 @@
       ]
     },
     {
+      "id": "6ceba6a84f232c",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 49 · 2026",
+      "published_at": "2026-12-04T08:00:00+00:00",
+      "headline": "Bhopal to honour 22 Champions of regenerative agriculture at Prof Rattan Lal Awards on World Soil Day",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Bureaucrats India",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT2dFSVc3ODBwTjR0aXNuWHVKb2l2YVFrOFpJYzNjSjljT2ZZXy1nUDFYVFFrQ1lCd2hJMUh5aHhmWXFmYkQ2QXdRY2RPbTNvQUpLZ2xQbkxFaXJNNHhJaHBSQnFJaE9pZEdnWDhHYWo4X1hRX0NZaUIyLVpidTAyTE41M191MUVtdV9mZEFqZTRNYlBVakZiaWFNMlRuZ2RMVzNVZWlrT0lZMVpNcXpuYTlwM1hhSnhUYkdvNVFtVXdvXzBOcTlQcTJQc29JSjNTby1LREZsX1ItazFuYVBVUWV2QQ?oc=5",
+      "pestel": [
+        "Environmental"
+      ]
+    },
+    {
       "id": "42c52f32eaed2b",
       "cadence": "weekly",
       "theme": "pestel",
@@ -190,24 +245,6 @@
       "pestel": [
         "Economic",
         "Environmental"
-      ]
-    },
-    {
-      "id": "394eb91cb4e1ce",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Microbial & Biofertilizers",
-      "segment": "microbial",
-      "date": "Week 49 · 2026",
-      "published_at": "2026-12-03T12:18:00+00:00",
-      "headline": "Absolute enters Africa with INERA, positioning biologicals for new agricultural growth market",
-      "summary": "This development affects the microbial & biofertilizers value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "AgroSpectrum India",
-      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYXpYM19SbWI0Qy1wOS1TNlRseGJ4YUYtcnJfZllRR0JCdHVqV3JLVklGRjNQV01ZWjRIdUVVS0d6QzZwVVdteUd2bUJnQ2VRRnNvdVNrbjBBLUJFQzdCc18wZ0w4VjhlNUJmNW93MzZITWlvNkc4UnJndS0zbEo4RXZCWTFOeV8zbTNVZGhQa3dnRlVsNHRKa3JVSFpva1lrUHRQN0t6OU00XzBPYkF2MWtUZm1FVzh1X3VPQ24yell0V0FnUUdTRlR1dGNweXVPLUhoSHRIbWJzYmljN1FvUw?oc=5",
-      "pestel": [
-        "Economic"
       ]
     },
     {
@@ -382,24 +419,6 @@
       "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
       "source": "Spherical Insights",
       "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPemhNQWlVanVrQ2RkM2RLMkpEblFWTzVwSlJnR3J3dzJ6dXZycWlEMjJpdUZyZnZlZjdSSzdrS0k0aEJOMXJ4Mk9icTIyNVZQSEdqLURteXd4Q08xUW1mdzV2eHN2NXRZRjlLeXhBX3RITTVXajY4ZzlFQTZJWlV2R2Q0S29rc29XM2tfUXAwUE9GMF9PSkJJbmNLMkt3eVJKY01SMlRaSzNRODhFazB4c2dPLS1Cdy00WjdNOWwyZFZSbHhx?oc=5"
-    },
-    {
-      "id": "6ceba6a84f232c",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Regenerative Farming",
-      "segment": "regenerative",
-      "date": "Week 49 · 2026",
-      "published_at": "2026-12-01T10:30:05+00:00",
-      "headline": "Bhopal to honour 22 Champions of regenerative agriculture at Prof Rattan Lal Awards on World Soil Day",
-      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Bureaucrats India",
-      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT2dFSVc3ODBwTjR0aXNuWHVKb2l2YVFrOFpJYzNjSjljT2ZZXy1nUDFYVFFrQ1lCd2hJMUh5aHhmWXFmYkQ2QXdRY2RPbTNvQUpLZ2xQbkxFaXJNNHhJaHBSQnFJaE9pZEdnWDhHYWo4X1hRX0NZaUIyLVpidTAyTE41M191MUVtdV9mZEFqZTRNYlBVakZiaWFNMlRuZ2RMVzNVZWlrT0lZMVpNcXpuYTlwM1hhSnhUYkdvNVFtVXdvXzBOcTlQcTJQc29JSjNTby1LREZsX1ItazFuYVBVUWV2QQ?oc=5",
-      "pestel": [
-        "Environmental"
-      ]
     },
     {
       "id": "7f8200ff01febe",
@@ -1373,26 +1392,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdTFhdTA3QTZMbzdhd1dhZmtlbmtjUjdvbXVWUzd3eENOVS01UGtibVFVSDRpdXBfNURzRERya2lpR3d4VVA5VmhBdXIwYUU1c1hPeWFhdlgtQXdsVXZhTVdhNU9LNUQtUnV6ZmRlV2NqUjJVajNseDNyS1NIVjZ5NkFFSjJ2Z1FYd2hyZGNDYWdoZmFwN1VqdXNRbVp3MmVRZDl3eXBtY0JzcElsc0ljeXJRTVBjUlp3M2UwbzhObjRXRjNpZHBDeThEcE43a29EQ3V4UDZZQQ?oc=5",
       "pestel": [
         "Social"
-      ]
-    },
-    {
-      "id": "1697786cbac6ca",
-      "cadence": "daily",
-      "theme": "regulatory",
-      "geography": "India",
-      "sector": "Carbon Credits",
-      "segment": "carbon-credits",
-      "date": "15 Nov 2026",
-      "published_at": "2026-11-15T17:03:24+00:00",
-      "headline": "India's carbon credit market needs liquidity and credible price signals",
-      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Review eligibility, compliance timelines and incentive access before committing capital.",
-      "source": "Business Standard",
-      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTGZpelhkX2V1ak8tMk9rZFpoZjZ1V1VlWHBGSXFGOEFJYjRuRXZ1Y2E4ampIWHZNcm5nUGcxeGJ4S0pHd3oteGRjYWpCY1JaV01rZzY3UmRYY1V4OTRubzZvc2YzZGxNZVU4WlFoOFY4aWZFOFN5T0dzaTlaNVdqV1dfcVBHSEpoOHNMUTlwOWtJQms4M3dhcTFYS0tNNHhER29hMmFIckFhN3lUbWJ1aGc3RmdSWndYWURwZzV1QlF3YVJpeGV1a1RPa2lYaktjMk4xQWlWQkl5TG9ocUHSAd4BQVVfeXFMTkxmaXpYZF9ldWpPLTJPa2RaaGY2dVdVZVhwRklxRjhBSWI0bkV2dWNhOGpqSFh2TXJuZ1BnMXhieEtKR3d6LXhkY2FqQmNSWldNa2c2N1JkWGNVeDk0bm82b3NmM2RsTWVVOFpRaDhWOGlmRThTeU9Hc2k5WjVXaldXX3FQR0hKaDhzTFE5cDlrSUJrODN3YXExWEtLTTR4REdvYTJhSHJBYTd5VG1idWhnN0ZnUlp3WFlEcGc1dUJRd2FSaXhldWtUT2tpWGpLYzJOMUFpVkJJeUxvaHFB?oc=5",
-      "pestel": [
-        "Economic",
-        "Environmental",
-        "Legal"
       ]
     }
   ]
