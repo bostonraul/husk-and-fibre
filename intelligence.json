@@ -1,21 +1,59 @@
 {
-  "generated_at": "2026-12-07T13:20:01+00:00",
+  "generated_at": "2026-12-08T14:22:56+00:00",
   "reports": [
     {
-      "id": "6d83a5795f270d",
+      "id": "274d38151bcc51",
       "cadence": "weekly",
       "theme": "pestel",
       "geography": "India",
-      "sector": "Regenerative Farming",
-      "segment": "regenerative",
+      "sector": "Biochar & Activated Carbon",
+      "segment": "biochar",
       "date": "Week 50 · 2026",
-      "published_at": "2026-12-07T09:55:06+00:00",
-      "headline": "Bhopal honours 22 champions of regenerative agriculture at Prof Rattan Lal Awards on World Soil Day",
-      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "published_at": "2026-12-08T10:17:05+00:00",
+      "headline": "Himachal Pradesh to set up India’s first indigenous Biochar plant, Targets 28,800 carbon credits",
+      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
       "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "India Education Diary",
-      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcVlLMWdOVGYxQ0pQZ2MwQzNyem9SdmszYW9mbTRwR2h4TF9OdjVEQlczRXFsaXdra3RPY0o2QmFzSGRlSzZhRHB3U3A5TV9OS3JaX3dOWWVSZnhyQVdmSzVfazdpTVFScEZBdENUWWtvQnJoZ1VSOVRmbDF6OTdfZUZCS1dFYk9RdWh6OEtXR3JKNXJkXy1TTTVNcmhYcUFPNENaOTZIS2tLV2t4ZmEzTVVDM01zUkh5dVloc1Z1UWI1LUZxWXQyXzJhZw?oc=5",
+      "source": "AgroSpectrum India",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZmZmeXRfMkdEM1YwaEVjQ0JuSDYwanNxajZ3dXp5eHE2N2p2eklqd01zQUZldGhhSmZsdXU4OVpTRmUzSXNHRnl6Z1VhVTlvQjJNX1d1STJ3SU1VelFjOFQyMVJldXJYRjdSVHJTZXZVcG53VDJKYmJoQmdFZUc5TFVadlB6Wng5VjdOano5X1dEUDdGMGlUVzZVWW9JTUZUbkRXb3RJYVZvTXpjVUNDNkdEZ1c0U253dk1OeDNKU2dmU1VRQVNtblZMejA3WFNYY013TFppU0UzZw?oc=5",
       "pestel": [
+        "Environmental"
+      ]
+    },
+    {
+      "id": "bd27ea2a4ae785",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "Week 50 · 2026",
+      "published_at": "2026-12-08T01:10:59+00:00",
+      "headline": "Carbon Markets, Cotton Stalk And A Startup's Rural India Bet",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcHg3ZzZZc2RySXZfd203RXluNUlfTjcxWW0xekgzQ0h1bENJTXJ6SHFkUHpsbUNoWnRjMEc1QmpwOWI5MGhiWER1WTNyQlFpSEtiVFZQSk41dVVncXdRTjZRZGs0ZXNhWlhPUFRMUjdoLVVibHJuaXViaTJOUVVtclFGZThMYzR0UUVuRm5iOGJRejVWQjRaQjNtUFdCbXZzWHFjTtIBrAFBVV95cUxPQ1dvZVdaYTR1QklTZHIxNmdKUG1FSm13c1ViQzU5UXh1WUgzQl93Y1gwLWltRUZiN1AzWFJyZWpoNUFsSUQxTmg0STg0VGx2R3UyMEtNVENzbWFndVNoWnlQalQtVmJXXzFwWmNKUGpWelcxR3VrdnVfd1BreTJ6VmI5TUhKZmdrT1VLU1ZOaFZnOEo2SDF3alhTcS1MU25seWhWY285NnNCeTY0?oc=5",
+      "pestel": [
+        "Economic",
+        "Environmental"
+      ]
+    },
+    {
+      "id": "154cdb8447c27a",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "Week 50 · 2026",
+      "published_at": "2026-12-07T16:40:51+00:00",
+      "headline": "The Global Carbon Market in 2027: Where Will the Next Billion-Dollar Opportunities Emerge?",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "CarbonCredits.com",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95WHFRdHdNVjE1aXRueWtObl9oUUNSLXhvbVVsMHRSbDlidDRFdU1pLW1QZ0FJZDNiempYX1VNZzRhZVE2b0czcFU1d0U2MnJYbWJJY1JXRE9fNk16QUZ0UFU1MHNwQ0k3RkdnQ1hGQXE4WlNI?oc=5",
+      "pestel": [
+        "Economic",
         "Environmental"
       ]
     },
@@ -394,24 +432,6 @@
       "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
       "source": "Business News This Week",
       "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZ09WemdHMHBCOExVUzVGR25wakd1VFdGLWJMX3RLdmNDUTJzMVBqU1F0aEpweGpVcUNFQVByQndKU2t4RjREOUszYkVlUi1sQmM3T293bzVwcDB3VG5PU1BQZk9xbHVYZkJLcldraTNHam5kRmhXUTZDVlZXOG9iaTBMTnRfU1lkNVFhVG1MVmxZV3E0ckVyd2t6cVNwQ1NpUDRQeVZVR0RsLXV0czBScy13YXdtQVh5cGVLdVR3a3ZwU2VuSkFqNlJ5M0VtWmJueEJXWGVDbWJvOUhaWXRSdm4xdzJaSThf?oc=5"
-    },
-    {
-      "id": "6ceba6a84f232c",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Regenerative Farming",
-      "segment": "regenerative",
-      "date": "Week 49 · 2026",
-      "published_at": "2026-12-02T11:55:25+00:00",
-      "headline": "Bhopal to honour 22 Champions of regenerative agriculture at Prof Rattan Lal Awards on World Soil Day",
-      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Bureaucrats India",
-      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT2dFSVc3ODBwTjR0aXNuWHVKb2l2YVFrOFpJYzNjSjljT2ZZXy1nUDFYVFFrQ1lCd2hJMUh5aHhmWXFmYkQ2QXdRY2RPbTNvQUpLZ2xQbkxFaXJNNHhJaHBSQnFJaE9pZEdnWDhHYWo4X1hRX0NZaUIyLVpidTAyTE41M191MUVtdV9mZEFqZTRNYlBVakZiaWFNMlRuZ2RMVzNVZWlrT0lZMVpNcXpuYTlwM1hhSnhUYkdvNVFtVXdvXzBOcTlQcTJQc29JSjNTby1LREZsX1ItazFuYVBVUWV2QQ?oc=5",
-      "pestel": [
-        "Environmental"
-      ]
     },
     {
       "id": "f93f0f84c9d0a2",
@@ -1375,21 +1395,6 @@
       "pestel": [
         "Environmental"
       ]
-    },
-    {
-      "id": "c96795baf1067c",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Carbon Credits",
-      "segment": "carbon-credits",
-      "date": "Week 47 · 2026",
-      "published_at": "2026-11-16T19:51:32+00:00",
-      "headline": "From landscape priorities to investment opportunities: Unlocking finance for nature-based solutions across ASEAN",
-      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "International Union for Conservation of Nature",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTV8xRVFHNGFQT2ZKWjByaUNxZGdmS2F3QWp3WGZQaV8tNDJsWFBFd0l3a01JdEY3Y0FMMFNUQWthR05fcHAyTldZdlI2bTk4dWlkd3FNRUpRaTBONW5CY0hjYm43SWpLdFBjaWRBbkVtNTR0cDlyX0Y4NG9pbUFmM0ZpbmJ5MWJ1ZUxfdmgwZjA0OVp4cHhXTjJXUVM4bmx0T3NyYzF2UXl4OHpmVGVNbjhrOF9NOGs?oc=5"
     }
   ]
 }
