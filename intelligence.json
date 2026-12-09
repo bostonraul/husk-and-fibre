@@ -1,20 +1,101 @@
 {
-  "generated_at": "2026-12-08T14:22:56+00:00",
+  "generated_at": "2026-12-09T16:39:39+00:00",
   "reports": [
     {
-      "id": "274d38151bcc51",
+      "id": "6333d833647fda",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 50 · 2026",
+      "published_at": "2026-12-09T09:36:59+00:00",
+      "headline": "Explainer: What is regenerative agriculture and why does India need it?",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "DD News",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejA5TFNMQkhGVW5QXzh4LVdOTHV0bVYySDRRSGV6dUFZNUNVd0o4b3cyaFA1aFpwTGJGQlF0SmhZTmw2cFZqclR0aUZacDlaVkRPSkt1SEF2YkhObUp6MzlDZ0NVeWhHZ1l1a0dSdWV5cTBaay1zTE8zeUZrMnI5WE01MHk1RW9FOVlTZDVHc1haLXp6d3hIcTBhWQ?oc=5"
+    },
+    {
+      "id": "772d4d75fb4c60",
       "cadence": "weekly",
       "theme": "pestel",
       "geography": "India",
       "sector": "Biochar & Activated Carbon",
       "segment": "biochar",
       "date": "Week 50 · 2026",
-      "published_at": "2026-12-08T10:17:05+00:00",
+      "published_at": "2026-12-09T05:21:24+00:00",
+      "headline": "India’s First Indigenous Biochar Plant to Come Up in Himachal Pradesh",
+      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Dainik Jagran MP CG",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLTltTWh3UnUyNm4ySlE3cVVrZ1BnZHFQRktIN3ZmYVc5WU04dXJ4a2NlMzAyeFZWdU9VbkVIRjg0eEJVMnZPMHB2NDBuek9SM0pOZUNRWFMyUFhhSXFXOVc5MHAyVms1c3JIZ0FzNGlTTnVwdnNFMV9aRnJLZllZaUVueWtvV3ZROVVJQmhBbnp5Z3hBVDZqVk9KQWE3U0padnFaUy16V09jUlItODVjd3V5WU9KM3pRS0EtZnNqNVFSSXI5M1FfSg?oc=5"
+    },
+    {
+      "id": "97c145c2901803",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 50 · 2026",
+      "published_at": "2026-12-09T04:36:05+00:00",
+      "headline": "Soil to Snack: Mars and Danone Team Up on Regenerative Agriculture for U.S. Dairy",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Global Brands Magazine",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zcXBnUDhLNFgzbnFjWjN3QjF3ZW52QkRremhkWFlQZ3NuYThLQ1JXaGwtUlZ4V3d0MVRvMm5kUU1NTUIxUm9wd1ZzWWVaVUIxVW1tZXY3eElyZ3lKOUp4aGJrY0I1TEtNbUdneFN0VFFRcUJEM0dr?oc=5",
+      "pestel": [
+        "Environmental"
+      ]
+    },
+    {
+      "id": "977c41b5da60e7",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Biochar & Activated Carbon",
+      "segment": "biochar",
+      "date": "Week 50 · 2026",
+      "published_at": "2026-12-08T23:15:00+00:00",
       "headline": "Himachal Pradesh to set up India’s first indigenous Biochar plant, Targets 28,800 carbon credits",
       "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
       "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
       "source": "AgroSpectrum India",
-      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZmZmeXRfMkdEM1YwaEVjQ0JuSDYwanNxajZ3dXp5eHE2N2p2eklqd01zQUZldGhhSmZsdXU4OVpTRmUzSXNHRnl6Z1VhVTlvQjJNX1d1STJ3SU1VelFjOFQyMVJldXJYRjdSVHJTZXZVcG53VDJKYmJoQmdFZUc5TFVadlB6Wng5VjdOano5X1dEUDdGMGlUVzZVWW9JTUZUbkRXb3RJYVZvTXpjVUNDNkdEZ1c0U253dk1OeDNKU2dmU1VRQVNtblZMejA3WFNYY013TFppU0UzZw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWl9NSjJYU1NmaXhDQTdJNXV1U2hvZTVPa3lHbGtPQy10dlVCeG10ZXJ2M2MzekRpZWFaNnB6QTBJLXRWQWIxbjBFME9PVWlLWVNYV0ZwOGhzTGg4ZkxObWExQjQ5c0t5T3pzQzNLTy15UG5kNHR2bFpCcHpzZU1OQ2hJcmpHQ0ZCbGxBZ19zWlBRcUJnczJKVHdqTnJhb2c2bkl6aEJjQmVQcTc3Zk52dHlvNjgxSlRwN0VFRnIzTTRKUGloY2t3d1VEX29MVTRVNWtHZGxtY3o?oc=5",
+      "pestel": [
+        "Environmental"
+      ]
+    },
+    {
+      "id": "2aa830dfc6d171",
+      "cadence": "daily",
+      "theme": "deals",
+      "geography": "Rest of World",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "08 Dec 2026",
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "headline": "Mars and Danone USA Launch Regenerative Agriculture Partnership to Invest in U.S. Dairy Farms",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Track counterparties, valuation signals and local market-access advantages created by the transaction.",
+      "source": "PR Newswire",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNclMybWlzRHc4VTE4QmdudGJUR0l1ZnZid2lSU3hGV3RrUlVXckVpTnEyeUszT2JaQl9PaVZrc1Q0SGo1aVp0UFFjaVhyNzRoV2VOaUxGZ2h5ZHBoalhnaEs2OFpTc3dwVjFTTFJ0bGRWSVRDUlRUa2d6Y3VLLXNxUmdTMEtYdGpDdnJ4SV84bWFOejZGdmJueFdnLTlBZVhPdUtfQ1AxTDA2T19EbWdia0t1cHNMNVo2OXk1ZlJ1eUhpbXdyOE5uZlo4Ym1CeE5fSHpMNlZPZnM1cmFodEhLMw?oc=5"
+    },
+    {
+      "id": "9a7a3c4174c121",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Biochar & Activated Carbon",
+      "segment": "biochar",
+      "date": "Week 50 · 2026",
+      "published_at": "2026-12-08T13:30:45+00:00",
+      "headline": "Sri Lankan-linked company leads Thailand’s activated carbon industry",
+      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Newswire",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTkdRVzlkenM0UDh1MlF6djcxQk5MdlI5a2RmeHRJMHM0LVFIZVQ5ZHRwbjd4R1d0cGtzNG1rTlpfU3JpT3E2c2JkQWphUGRSdUhFR0NUY3ppeDNLZDRja19FMGRJYzBUbTFsempOZHhDalh2Q2hXdmdVM2c3empwbkZLLVBLVTNzS1dpT3gxOEs0Sno4dGk4Ym9GNHdGZ2hxanRpM09R?oc=5",
       "pestel": [
         "Environmental"
       ]
@@ -39,6 +120,21 @@
       ]
     },
     {
+      "id": "8d3d7709b9f7a6",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 50 · 2026",
+      "published_at": "2026-12-07T21:00:00+00:00",
+      "headline": "Food Giants Embed Regenerative Agriculture in Supply Chains",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Environment+Energy Leader",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQzZhbUxNdnpJR3dhSVBCeERaM2I2MVNEbVo0VTh6VDJuRk1vQURScWFlVXlHc1FXdmpqZ0Q5VEVXZkRPckJfSFljNWMwSkppVGtnUHRpS28wbFRRTW1OeDNUZFJDNHZ2anpRc0VTcmE1T2lDMV93RWdSMjRra2NYeEpRbDZnYTdCc2tHVV9tNXpfQ2xGanl5VkthMmgyeDA0VUp1Q3YwNzhpbGsxTUI4YVFKRzc?oc=5"
+    },
+    {
       "id": "154cdb8447c27a",
       "cadence": "weekly",
       "theme": "pestel",
@@ -54,6 +150,43 @@
       "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95WHFRdHdNVjE1aXRueWtObl9oUUNSLXhvbVVsMHRSbDlidDRFdU1pLW1QZ0FJZDNiempYX1VNZzRhZVE2b0czcFU1d0U2MnJYbWJJY1JXRE9fNk16QUZ0UFU1MHNwQ0k3RkdnQ1hGQXE4WlNI?oc=5",
       "pestel": [
         "Economic",
+        "Environmental"
+      ]
+    },
+    {
+      "id": "0c7989ddf107b0",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Microbial & Biofertilizers",
+      "segment": "microbial",
+      "date": "Week 50 · 2026",
+      "published_at": "2026-12-07T11:34:00+00:00",
+      "headline": "Agricultural Biologicals Market to Reach US$ 43.10 Billion by 2034 at 10.2% CAGR, Driven by Sustainable Agriculture and Expanding Biological Crop Protection | Exclusive Report by T",
+      "summary": "This development affects the microbial & biofertilizers value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNUJOdGw4a2N5eDdDVWktb1VXUDdES1JKc25oUEFXcUhRNE9Md3BOVFRCZUpFX3dsdUVnSnlKNWRaZGxpUnBodS1IbnZnMTBQYlZjUUJPUUk3X25VTmdSQjBHSlo2VHJKZmxURlowT1pjNXdXZE9Lcmphc2dUSTdkaEY2S2luR3cybWZ4S0ZWS0hma1dsUGVFa3pvWEhxcU04el9NNnB4anA2SVZfNUhj?oc=5",
+      "pestel": [
+        "Economic",
+        "Environmental"
+      ]
+    },
+    {
+      "id": "6d83a5795f270d",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 50 · 2026",
+      "published_at": "2026-12-07T09:55:06+00:00",
+      "headline": "Bhopal honours 22 champions of regenerative agriculture at Prof Rattan Lal Awards on World Soil Day",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "India Education Diary",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcVlLMWdOVGYxQ0pQZ2MwQzNyem9SdmszYW9mbTRwR2h4TF9OdjVEQlczRXFsaXdra3RPY0o2QmFzSGRlSzZhRHB3U3A5TV9OS3JaX3dOWWVSZnhyQVdmSzVfazdpTVFScEZBdENUWWtvQnJoZ1VSOVRmbDF6OTdfZUZCS1dFYk9RdWh6OEtXR3JKNXJkXy1TTTVNcmhYcUFPNENaOTZIS2tLV2t4ZmEzTVVDM01zUkh5dVloc1Z1UWI1LUZxWXQyXzJhZw?oc=5",
+      "pestel": [
         "Environmental"
       ]
     },
@@ -86,6 +219,21 @@
       "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
       "source": "The Avenue Mail",
       "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNHE3Z1E1T0RCbDQ5OUZOczZyV1ZpclNJTktERncyeE5MV3k4R01RYmQ5cVpDZXVnS2wxRHBxd0laNVR2YVYtdHkzd010RlBCQl8xS285OW1HQ2s2QVlMeFlSUnNmU2NLMEhzUk8wT2FGaTBTaC1FNVFHMUYxNXRoeTVUcEZDWEV0dVI4LTR3?oc=5"
+    },
+    {
+      "id": "ecb382a1fdf84c",
+      "cadence": "daily",
+      "theme": "capital",
+      "geography": "Rest of World",
+      "sector": "Microbial & Biofertilizers",
+      "segment": "microbial",
+      "date": "07 Dec 2026",
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "headline": "Biologicals in Agriculture: Types, Rules and Funding",
+      "summary": "This development affects the microbial & biofertilizers value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Compare the funding structure with project maturity, contracted demand and expected cash-flow timing.",
+      "source": "iGrow News",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IakhPakVYUVdIek5kZVlzX2lDaVpxRGZWTlhqSFNPbG1iRjYwb1c2Rkxma0lxSmVCUVFoYUNoQmlhdFh2WUVtTWg2ajNDV0p6eEpFRmRGeW1OZ2huNVE?oc=5"
     },
     {
       "id": "650971773c6f31",
@@ -347,21 +495,6 @@
       "pestel": [
         "Technological"
       ]
-    },
-    {
-      "id": "6333d833647fda",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Regenerative Farming",
-      "segment": "regenerative",
-      "date": "Week 49 · 2026",
-      "published_at": "2026-12-03T06:51:06+00:00",
-      "headline": "Explainer: What is regenerative agriculture and why does India need it?",
-      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "DD News",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejA5TFNMQkhGVW5QXzh4LVdOTHV0bVYySDRRSGV6dUFZNUNVd0o4b3cyaFA1aFpwTGJGQlF0SmhZTmw2cFZqclR0aUZacDlaVkRPSkt1SEF2YkhObUp6MzlDZ0NVeWhHZ1l1a0dSdWV5cTBaay1zTE8zeUZrMnI5WE01MHk1RW9FOVlTZDVHc1haLXp6d3hIcTBhWQ?oc=5"
     },
     {
       "id": "7b96ca3c3688da",
@@ -1257,142 +1390,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNd2FaY2lIN3B0NnQ3SDFnaE0xeWVaOWN5dEltOVNiYmd6Mjc5aENwcmt5X1E4SnpIeE02OGdmMGRHbHZFeE10emVPQnpOSlNnT2tSN1AxVnB3VmdJVkhDMFIwQ2luM0hOWlRMVFphLWhsNF9SUnRSdTE4dnZ4NHh3bHhDSmhnNzZqWXpjY21ZdDlJdGNMeXJ1S2t3eUhqVnpFUThqOFBaUUxiZ0VUOUNZRkRpRG9fSkVBeWg3bndtSUpiOUh4Z3NVdlI0NFJOSk82SkxiY0tGbnFfQkliVEZDVGJ4Q3k5azNPS29WVDYyX0RsVl81d3VpTGFDaHc0NTdrb2JtcVJvNS1meTM4UHd3SVV5NjBNVGhO0gGeAkFVX3lxTE84ZkdHYWV6WF95Q0Q1QmJkenpaVG8zNnd5anAzenQ5M1VubmhPM2UyRHZfWEdBbWRNNDBLMjBMTzBGQjQ1RFh5cU5nUjlQR05JME9TU0tFbEItZnBpNGM4aXVISFN4OTREWjhsVWJnc3lDQUFIZlp3VE9SWDVEaGoyd2VLaTc3ZzJudEV3aXdvSlhwMm9zV2dqUFRVRlZfN2xRcTl6dzhIemNoNm1ySzZQS3BqMmhFSEdOcmNEMkdFamRGMUt6R0ZDckdBbFhXcXBiOUVLaXJZdlRvUk5LLWRIQVRwOFYzVEFtbTVwMk1uTnc2dDVLWWZzNTFCNk1Db3R6dlItV1B6WmNjSTc5ZHhlOFhOdm9iYjJWcURVb0E?oc=5",
       "pestel": [
         "Social",
-        "Environmental"
-      ]
-    },
-    {
-      "id": "77d18762e0b108",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Permaculture & Agroforestry",
-      "segment": "agroforestry",
-      "date": "Week 47 · 2026",
-      "published_at": "2026-11-18T08:00:00+00:00",
-      "headline": "Private investment fuels Virginia Tech’s agroforestry research",
-      "summary": "This development affects the permaculture & agroforestry value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Virginia Tech News",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JVk04TFU4Y1BjQmZOb0ZmVS1pcHZUS3VIV3dZX0hSZWR6MzlRc09falB0WE00VkJjUkM3U1pMb01qcmIwMHhpSkg4LTlqa2Q5RVhjUnlYRG5xUWFueWEzTmNMWDh6RXNtbTRONGZISW5HQm1JNFE?oc=5",
-      "pestel": [
-        "Environmental"
-      ]
-    },
-    {
-      "id": "a1795a12caed67",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Regenerative Farming",
-      "segment": "regenerative",
-      "date": "Week 47 · 2026",
-      "published_at": "2026-11-18T06:26:59+00:00",
-      "headline": "ASEAN backs urgent shift to regenerative farming to secure food supply",
-      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "jiji press",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSkVGRW9MalJ6bDdiME8zdmJnZEV4Y0FSUVJFOHFFRWxuWnp2c3ZOaFVfRFNNRndGY2tEcFFrSVVxd0RBX1lDckQyOFhudXJNQlVGXzV3V3Nrc0dwQmFILXVnRHRzMWk0b3RHR2FrS2VlR0Q0SXhPQXR6c0QwU2dDY1BRSVB0ZUVka0dIWUVSdHhFaTJ3dFM4?oc=5"
-    },
-    {
-      "id": "6271a7067df9b1",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Microbial & Biofertilizers",
-      "segment": "microbial",
-      "date": "Week 47 · 2026",
-      "published_at": "2026-11-17T14:52:39+00:00",
-      "headline": "Agricultural Biologicals: Industry Giants Expand as Specialized Companies Fight for Market Share",
-      "summary": "This development affects the microbial & biofertilizers value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "AgroLatam",
-      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS3hJMjZRZF9LU1FhRWZqbnY5Zkt0R2QtamdteFhOS1F0bzl4dkc0SUt3TlFGNzRRdFlqbDV4WDVvZVV6NVItSHR2UGJGWWVvSE1EVmM3cFNqb3NTeFVsMlFENmNxSFNhNHFzLXRnQmNDYlpWZERKWEVFWWRDUFFJbXBaczZFQWdaazIta3plSzZzNE1nUDFHazRiRVZXakdmRU9JWktmZmgtbEJZWlc0ZlNSYjBaZw?oc=5",
-      "pestel": [
-        "Economic"
-      ]
-    },
-    {
-      "id": "7f95cb74fb3937",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Regenerative Farming",
-      "segment": "regenerative",
-      "date": "Week 47 · 2026",
-      "published_at": "2026-11-17T13:45:13+00:00",
-      "headline": "Food, drinks majors sign regenerative agriculture initiative",
-      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSGxzMHRmMEEzdWZNY251VVFrOVJGd3Z2UW1wYmk5am0zUmJ6dTNCLXhobm5ZcUdNdVdYU05Nem1kSWhoVGp1VjhSNHJfdldjckVIVUdFWENQYzJRNkk1NDJqS3RMaUczdjRpdFFoMHZoNlc5QllYLTNXelZJSWtKNzlwZWRGZzV4aW1iM0llaHJrVkFhbHZQVzd0aTdIMGlOM0Qw?oc=5"
-    },
-    {
-      "id": "19244936cd8474",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Carbon Credits",
-      "segment": "carbon-credits",
-      "date": "Week 47 · 2026",
-      "published_at": "2026-11-17T13:32:09+00:00",
-      "headline": "Explainer: Can the Paris Agreement’s new carbon market deliver high-quality credits?",
-      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Clean Air Task Force",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUXpWam9CckZLOWllS2Z3RTBRU20wUDFmZkJ2dHozRUFyVks3Z3BhZ0JsWUJmaGhsdHlldE5fVFpUYy1YVjhHcl9BX1lJUDFueEhfNnI1VmhWZUgzeWRLaXRCSkc2TDZ6NUdXdWUwc3MwSlJRX0dVWDEzT3VOc1lueFNkZGNoeHkyTEw4TmplelNUa2FGX25lNl9ZbXl5dWtkZ1hTN0h2dE9QbEFscDBF?oc=5",
-      "pestel": [
-        "Economic",
-        "Environmental"
-      ]
-    },
-    {
-      "id": "f9ecb3df178130",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Bio-Based Materials",
-      "segment": "bbm",
-      "date": "Week 47 · 2026",
-      "published_at": "2026-11-17T10:12:52+00:00",
-      "headline": "Growth of the Bioplastics and Biopolymers Market Driven by Increasing Applications and Rising Demand",
-      "summary": "This development affects the bio-based materials value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "openPR.com",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzd0dUJmSThGeXNGeUJIQVd2eEtEd0xwSW5Ydk9iUlZmNmJDM2tSVm9CbTVuMF9qb1lQeHh6blV3SWhfZzNfVF8tV09obTJFYkd2ZUY5Mzl2SklHSWFEMktCRkltblFnRnRFaTRfdHJtSTdNVGZPTW1JSzhWZldXSEpkcV9mSUh1eUloMW9id1p6bTRwUXc?oc=5",
-      "pestel": [
-        "Economic"
-      ]
-    },
-    {
-      "id": "495c50b5b2f994",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Biochar & Activated Carbon",
-      "segment": "biochar",
-      "date": "Week 47 · 2026",
-      "published_at": "2026-11-17T09:30:37+00:00",
-      "headline": "Once An Earthshot Awards Winner, This Indian Startup Is Turning Stubble Into Biochar",
-      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "The Better India",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSlVqMmpPYjlVZzBqWlp3RWVFVlYwbnM4TXBHSExTRzZQdnpxWlNRTDhoQ0dKVjRORWtaeWF5NTN6dHhuZ3M1WDBUSkRDMnlOd2M0ZVY5ckcyLXdNQ3RQZnJ3dk8yOGd3SUVpeHhCWWh3Ql83ME9OZjJXYW9EZWdkWmI5UFdhZzNMN3RZZUpEc3pzUVdFTll4NVpfY1g4VkQwNmtWWWdsUQ?oc=5"
-    },
-    {
-      "id": "2839bd07ee64e8",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Carbon Credits",
-      "segment": "carbon-credits",
-      "date": "Week 47 · 2026",
-      "published_at": "2026-11-17T00:06:02+00:00",
-      "headline": "Forest Green Rovers purchases 56 tonnes of carbon credits from UK woodland project",
-      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "BusinessGreen",
-      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczlTZDM5YlpucGF4WlRFRENqcncweDljNjI5NlItVThXaTNGMDMxTDl3eGVWeUFSNi1TSFg5SElqVFZEdnV4MlItWVdLajFNRlBSRkJyTlJpcDkyOXJEOHphQzlMTWh6R2U5Y00xUy16elE1cVZXMlVJMXNIQmlMaVJLUklVcjZZMGFZaVZKYXNIWm0xTnpsNDA3NGNOMnhmXzQ2ZzNuc2hlUWxJVi11Q0lfZGZFaERC?oc=5",
-      "pestel": [
         "Environmental"
       ]
     }
