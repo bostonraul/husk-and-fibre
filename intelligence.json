@@ -1,6 +1,74 @@
 {
-  "generated_at": "2026-12-12T18:08:29+00:00",
+  "generated_at": "2026-12-13T17:36:43+00:00",
   "reports": [
+    {
+      "id": "5ea0aafed78274",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Biochar & Activated Carbon",
+      "segment": "biochar",
+      "date": "Week 50 · 2026",
+      "published_at": "2026-12-13T13:50:42+00:00",
+      "headline": "Malaysia's Palm Industry Missing Out On The US$5.4 Billion Global Activated Carbon Market",
+      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "BusinessToday Malaysia",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdi1wTlpXck1JQXA5eDJCcHNWWnV0YzJiUTNYWmVZWmZFTlMwTENYXzZ1OXdCUWNTRS1UZmdmNDhoOVBXdm1FVWFPVmUweXlfNDh1UDN1clJtdUV1NkF4QUNmN2pJQ3pNaTZuaUMxNnBCYUtqMFJJY2oydHNWMjduRDZPM1dFcGQ3UnIwRXhwM3ZnYVdnU2FjQjRxOGQ5cFNkeFUtMTVuS1kzbFZIa1FxMmozSGdNTGUwY0NaaGNrRlc1VV9vRlhpMGs5Qmc?oc=5",
+      "pestel": [
+        "Economic",
+        "Environmental"
+      ]
+    },
+    {
+      "id": "cab20217092294",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Uganda",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 50 · 2026",
+      "published_at": "2026-12-13T11:19:47+00:00",
+      "headline": "Regenerative Agriculture: Could it be a lifeline for drought prone areas?",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "NTV Uganda",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNVVLNVZvVzZlOE96eEMxM19nS2ZlM1lqWDF4bTJpWHpvV1o5c3RIemtlOS1HYm9saE5hQmhaMVFRbFNhWGd5NG5BT3ZfWDk3Wk5lNmxPVjQzYnZhbkd4ZEdkMllmb19jdjhwSGZ1N00tV1ZYZXI4WEh3eHd5ZXJDSnVxTUJRV29CT0dQSkdtc3l3YXdCc1JmLUJn?oc=5"
+    },
+    {
+      "id": "45b296c0051fb2",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "Week 50 · 2026",
+      "published_at": "2026-12-13T05:12:11+00:00",
+      "headline": "Carbon Market in Australia: Size, Trends and Forecast to 2035",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "IndexBox",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUWZaWHhlWmRucVJjMm0zN0VZYmFqM09xeHM2VDVSSTh6UTRuZ25vMXNYYjF6bFhhckFTTTg1NEpfOWFkMVN6S1o0bGxaeDNWZnctY0U1TTVTZm9JSWtYazZpRVNGeGh4cGxRbUhRRmo4VWZOTzZ3dHItdHU1RzMwcUJfYXhQZzJ3aDZqZDJiZTd6azhIWW00eWE2UlpOdw?oc=5",
+      "pestel": [
+        "Economic",
+        "Environmental"
+      ]
+    },
+    {
+      "id": "6333d833647fda",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 50 · 2026",
+      "published_at": "2026-12-12T18:38:08+00:00",
+      "headline": "Explainer: What is regenerative agriculture and why does India need it?",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "DD News",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejA5TFNMQkhGVW5QXzh4LVdOTHV0bVYySDRRSGV6dUFZNUNVd0o4b3cyaFA1aFpwTGJGQlF0SmhZTmw2cFZqclR0aUZacDlaVkRPSkt1SEF2YkhObUp6MzlDZ0NVeWhHZ1l1a0dSdWV5cTBaay1zTE8zeUZrMnI5WE01MHk1RW9FOVlTZDVHc1haLXp6d3hIcTBhWQ?oc=5"
+    },
     {
       "id": "ef1f5256ee20bd",
       "cadence": "daily",
@@ -18,21 +86,6 @@
       "pestel": [
         "Political"
       ]
-    },
-    {
-      "id": "6333d833647fda",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Regenerative Farming",
-      "segment": "regenerative",
-      "date": "Week 50 · 2026",
-      "published_at": "2026-12-11T18:56:38+00:00",
-      "headline": "Explainer: What is regenerative agriculture and why does India need it?",
-      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "DD News",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejA5TFNMQkhGVW5QXzh4LVdOTHV0bVYySDRRSGV6dUFZNUNVd0o4b3cyaFA1aFpwTGJGQlF0SmhZTmw2cFZqclR0aUZacDlaVkRPSkt1SEF2YkhObUp6MzlDZ0NVeWhHZ1l1a0dSdWV5cTBaay1zTE8zeUZrMnI5WE01MHk1RW9FOVlTZDVHc1haLXp6d3hIcTBhWQ?oc=5"
     },
     {
       "id": "7b431b66d9e21a",
@@ -65,7 +118,25 @@
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ1RKT0pyRHhtRHpKUFc1ZFd1bmY0TXBzUXFmdk55TDYxNlY2aUszbEZDQ2xHQldVV0dMRG51d1FiXzd0TUFjSEVTZUVvdDdxYlNoNHJid0FIa3N6aWtQNXpqblE2Rk1JNG9Bd3VmcHNfRWlJMkFhRVloQWM0SlRmUWVXYXdtQmRpamhpMkk2eEJsTkwyaXdSbjlReGctSFc4R1ExUk83bS1nSjJKYXNCemh2UWs?oc=5"
     },
     {
-      "id": "6855a736086a68",
+      "id": "263fa578dcd643",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Biochar & Activated Carbon",
+      "segment": "biochar",
+      "date": "Week 50 · 2026",
+      "published_at": "2026-12-11T07:07:00+00:00",
+      "headline": "CN Energy Subsidiary Signs $2.1 Mln Activated Carbon Supply Contract With Industry Customer",
+      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Nasdaq",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTklaSDIyVjFlYWVxODBGMlZEWnFJU0R2ODc0Qm1fdlpTVHJqZlF6Z3dWbmh6dWJxWnZVYlphU1R4QW1Mdm9abFRXM28zRVVLVENxOXhyWl9tQWFhQW9GMmtpWGs1OXduVTF4cVVOeFM1NVdqNFh0cy1ucFprVU9uRDhlYUdzOFNmaTgtVmJXYzBDRlhKTXdIVG1FVzQzYUpXZ3RYVklKdE9oYWhSYzhHWXlQbEhIQ00?oc=5",
+      "pestel": [
+        "Environmental"
+      ]
+    },
+    {
+      "id": "476f3170ab89ef",
       "cadence": "weekly",
       "theme": "pestel",
       "geography": "Rest of World",
@@ -73,11 +144,11 @@
       "segment": "biochar",
       "date": "Week 50 · 2026",
       "published_at": "2026-12-11T00:43:00+00:00",
-      "headline": "CN Energy Group Inc. (CNEY) Signs $2.1M Activated Carbon Contract",
+      "headline": "CN Energy Group Announces Subsidiary's Signing of Activated Carbon Supply Contract",
       "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
       "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
       "source": "TradingView",
-      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdFVIWWJldlF0TklYbW12WjF1WmVJUlNtYlR1Y29ZRDhUbmZ3T1dsUURWWGpkYXg1bURxcGp5T3VnZzVrcklDUDJia2xEcER6QTdwcld6LVo3QmdlNUZrMjNYSncwRmRWZms0bm9yVXBYMjlRSjFENGl3RE9zWXhKdEVYN3NlOHdsdUlES2tvSlZsN0VkS0RqNWpDLVJCM2tJT3RBS2VsOWpFeDUzWUF6bU5NNlFsWFh4eWxlVmltX0Y?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORDJGdk9iRHUxNEhOVERRZGxjbng5akVteEVod3dEUGMwTF91cnJMRUxMU0kwZ01LSkpBYVVSbFNSQXlUYmNwcE9teEN2UkNFY0Y0LXBCeWQyQlFEMk9TcS1oVmxtNXhSTDJqM3dKMXJFZEcwTzFJcjlNczlEb2JORmx6RURaNElnWktwZndqMnd4TUp6eHdUSDA5d1o0cEdYOERSbng5RGhDdloyVFk5SlJ4OTg2VnhSUFBNeGxMa255RS1hd1hvU0dKRGlPSGs3LWlQRzRwV2k1V0U?oc=5",
       "pestel": [
         "Environmental"
       ]
@@ -101,19 +172,19 @@
       ]
     },
     {
-      "id": "d33dec44c5a883",
+      "id": "6855a736086a68",
       "cadence": "weekly",
       "theme": "pestel",
       "geography": "Rest of World",
       "sector": "Biochar & Activated Carbon",
       "segment": "biochar",
       "date": "Week 50 · 2026",
-      "published_at": "2026-12-11T00:35:00+00:00",
-      "headline": "CN Energy Group Announces Subsidiary's Signing of Activated Carbon Supply Contract",
+      "published_at": "2026-12-11T00:43:00+00:00",
+      "headline": "CN Energy Group Inc. (CNEY) Signs $2.1M Activated Carbon Contract",
       "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
       "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUGNmN3BxanpGTFhyZDFnMXBFMmQ2X01tLV8xNW13ODFNM29yeS10a2pmczlFdUdzTXV0S1lxZmEzaUtET1ZMRTdZRUhDZFA2azNxNWhQbHUxWUZ6allnTHpQT0xCUE9tMWV2ajhWeGpGV0F2ZkpRN1BxNkVxZjZtZWRFQ3lqZXRWZmpfSkxNOEpLaEUxU0xZc1lB?oc=5",
+      "source": "TradingView",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdFVIWWJldlF0TklYbW12WjF1WmVJUlNtYlR1Y29ZRDhUbmZ3T1dsUURWWGpkYXg1bURxcGp5T3VnZzVrcklDUDJia2xEcER6QTdwcld6LVo3QmdlNUZrMjNYSncwRmRWZms0bm9yVXBYMjlRSjFENGl3RE9zWXhKdEVYN3NlOHdsdUlES2tvSlZsN0VkS0RqNWpDLVJCM2tJT3RBS2VsOWpFeDUzWUF6bU5NNlFsWFh4eWxlVmltX0Y?oc=5",
       "pestel": [
         "Environmental"
       ]
@@ -311,7 +382,7 @@
       "sector": "Biochar & Activated Carbon",
       "segment": "biochar",
       "date": "Week 50 · 2026",
-      "published_at": "2026-12-08T23:15:00+00:00",
+      "published_at": "2026-12-08T23:16:35+00:00",
       "headline": "Himachal Pradesh to set up India’s first indigenous Biochar plant, Targets 28,800 carbon credits",
       "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
       "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
@@ -1299,80 +1370,6 @@
       "signal": "Review eligibility, compliance timelines and incentive access before committing capital.",
       "source": "IndexBox",
       "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUTdXUV9Yc1hBaEZRSzBXQ1E3b1VGbXY3UkNLLXVzMGMwR0ZlUzlZVElXRHhiVzZ0RmpIbkJyeWNBbFNyVzJKVzlWNXZEOUhfdk9Hd3NGTXlJa19aX1hkclhZU3RnQktqd0x2cmVURmFhMW5YSW11T2VKVC00Wk9IcUYxSUFNQURjMkItanpINUxvS1psN2RSVTF3UUE0bUw0cW1uUS1MWk5JNHRzNjNMSld5WHhSTHJZM3d4UGNtT0huY01EN1ExRy1ueURtZFF3Y1lQLWZRUnk3U1h2MklB?oc=5",
-      "pestel": [
-        "Economic",
-        "Environmental"
-      ]
-    },
-    {
-      "id": "e11db5587cf87f",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Biochar & Activated Carbon",
-      "segment": "biochar",
-      "date": "Week 48 · 2026",
-      "published_at": "2026-11-23T13:31:00+00:00",
-      "headline": "Birchtech Secures Granular Activated Carbon Supply Agreement with High-Grade Activated Carbon Producer",
-      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWRUb19YVzJ0NEZpRnpzMGxlZmhtQjQyYW80YUVzNmhVQWRpY1h0QjY1MWJYNGJUdlc4enNKUDNPcHRYdktzb1A3OERSNkI5a1EzOVZRMXp2b1NvVnV0TXlwdkdNRm85d2syZHMxTE4ybGFuNlZiYlB6cTNIRFJ1RFdpYUFsV1JOY2lyTkFLVFFvVExad29MNjRZVGpMM0FGbjRFUjlYbw?oc=5",
-      "pestel": [
-        "Environmental"
-      ]
-    },
-    {
-      "id": "837b69a9017ae1",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Carbon Credits",
-      "segment": "carbon-credits",
-      "date": "Week 48 · 2026",
-      "published_at": "2026-11-23T09:30:50+00:00",
-      "headline": "Saskatchewan BECCS project selected for Canada’s carbon removal procurement",
-      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Bioenergy Insight Magazine",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUVxUkN5QWoxWTc3TTRUUU1QbmluaG1iUENEX2k3ZjFqNDV3clhXMC1Ib01DWHJTTmFyWVh4SmF0WkVEY0EtdFlHeWkya2dFUmNXNlQtR0Q3Tk1mdEVnbEd1ZjJxcGllSDJoV1NRazBuel9ORUJwODJUSER6MXhoRlZzWUNyQ0VuaHVkT0lQMWZ6UFlxWlJ6Z2dwUkotR19pd0w4M2lxdklBN25ZSV9NTw?oc=5",
-      "pestel": [
-        "Environmental"
-      ]
-    },
-    {
-      "id": "aef70ff581d04c",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Carbon Credits",
-      "segment": "carbon-credits",
-      "date": "Week 48 · 2026",
-      "published_at": "2026-11-23T08:00:00+00:00",
-      "headline": "NZ research proposes eliminating forestry from carbon market",
-      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Quantum Commodity Intelligence",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOHhhYmQyWFdNYXN4Q1lDSE9hVGpRRlVKYWVqdE1BNTlSZ3VoeXdaZE15allsTUVJeFpqU09YWEp6bTU1a1VQUWhUajREYkVxMGQ0X0FWQU9RdVhHTERDeHphRzJEZnVVVV9OQ1Q2Vlp4RFhoY3lIQUQxRlBSNHQyVl9TTWltN3pOdXdudWdrQWlVdDk3dFJzNkM5UWZuQkJJTXdVNXpkcFZDYnhjZEdJ?oc=5",
-      "pestel": [
-        "Economic",
-        "Environmental"
-      ]
-    },
-    {
-      "id": "d6edc5c118ac4b",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Biochar & Activated Carbon",
-      "segment": "biochar",
-      "date": "Week 47 · 2026",
-      "published_at": "2026-11-21T18:56:04+00:00",
-      "headline": "Granular Activated Carbon Market To 2035: Water Treatment Rules Support Growth - News and Statistics",
-      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "IndexBox",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTmhLY0lIdS1aQ3JkbWVPU2ZzVEFBZC03Zk1qeVFzRkk1NEt4RkREallYQVRnX3lKTFNYdHNXYkJOWEswWjZYaHdvR0VYQlF3d2lvb3FEaHpNYm82ZHlFbTRJTkVsTXpleW1nYzFhQ081TWludHM1SklKYUdHMk94ZlgwMjNPN0Q1emkxMWJhaFRmM2VKbkY5Z0d5djVPWVZzcnBpaGtDd09EUHVBNWJNZEdyVG4ydzNOeGc?oc=5",
       "pestel": [
         "Economic",
         "Environmental"
