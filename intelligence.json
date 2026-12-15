@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-12-14T19:10:10+00:00",
+  "generated_at": "2026-12-15T23:01:47+00:00",
   "reports": [
+    {
+      "id": "3761ad1c085610",
+      "cadence": "daily",
+      "theme": "deals",
+      "geography": "Rest of World",
+      "sector": "Agri-Products & Agro-Processing",
+      "segment": "agro-processing",
+      "date": "15 Dec 2026",
+      "published_at": "2026-12-15T17:24:27+00:00",
+      "headline": "🤝 Agri-Tech Partnerships Market Hits New High | Major Giants Trimble, Bayer Crop Science, Netafim, CNH Industrial",
+      "summary": "This development affects the agri-products & agro-processing value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Track counterparties, valuation signals and local market-access advantages created by the transaction.",
+      "source": "openPR.com",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUzhkeXF5OWs1RkxEYUxNRnE0bk5zR044TWpYbGNtZTc0ZjZVcWNadVdkTmZOQjNXVGZKeXhlemtRUFhFYnY5UGcwVGhMSDNMTWNEOTRMM0k2bms2VFhHWm5Mek5wNXpreDdyOUhuZkxuTE1WR1hfZDBsdGx4RDFNY2R0WGVHaHRfclg2XzVZcUo5Wkhfak5R?oc=5",
+      "pestel": [
+        "Economic"
+      ]
+    },
+    {
+      "id": "5c22e280b9e94f",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 51 · 2026",
+      "published_at": "2026-12-15T16:31:09+00:00",
+      "headline": "Mars and Danone Invest $2.8 Million to Cut Dairy Emissions Through Regenerative Farming",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "CarbonCredits.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Y0cTA0blZWSlVPT0FqVks3VTR1eHVGbFJIWElKT2VpYlE5OVhSNVEtNVQ0VzAzTVV6VXFiUDBnYXNXVFh5RWVzeVBpVWFYYWFiRTlhWHNmMDF2LWpuc2wwNVIzZlBVQk8xWmxzU1dGS3dna3VhMnc2WlNrSXZTZDBiazdzMTJ0V1VKOVBtQmxjVXVoZHVWYjAyenpVTkRQc0pKOC1fZ2JXaW8ta0RrNEpMZw?oc=5",
+      "pestel": [
+        "Environmental"
+      ]
+    },
+    {
+      "id": "0bff8eb97444a0",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "Week 51 · 2026",
+      "published_at": "2026-12-15T15:35:11+00:00",
+      "headline": "How Four Indian Startups Are Using Frontier AI to Restore Grasslands, Unlock Farm Credit, and Scale Carbon Removal",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "CXOToday.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeC0zTU02dFdYSHZvOGhPT2lON1Z1Y3ZGVHROQ0l6R3BVLVdtWHVnQmlkVlo1NjlTT29IMGxXblBWbXA5SnhYbl9ia0FTMnFMRDRXbEZNVkJBRVB0cFc4dWlTZTVIVEdock9NdU9NNWxRa3M1SDk2SUhFaHBvN1NDdHRid00zZnc1dy1peDNIbVU2emZDN0RwQWxOZE5NS282UE5pUDNOWVZ0Y1JUb2hCNHRkTTRKMUFHeVBsRmFPVnltYklFN2lLaU1mWS1zZXJKYVF3SEJfSDJHTmdhNWhKTmlsYw?oc=5",
+      "pestel": [
+        "Environmental"
+      ]
+    },
+    {
+      "id": "1df9e0462681ce",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Biochar & Activated Carbon",
+      "segment": "biochar",
+      "date": "Week 51 · 2026",
+      "published_at": "2026-12-14T23:59:00+00:00",
+      "headline": "CN Energy Group. Inc. Subsidiary Signs Activated Carbon Supply Contract Valued at Approximately US$ 2.1 Million",
+      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Nasdaq",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVlhlNmhpaTVGNkhJbWdlcEZyNS1iS3UtN0IyMXpla1owRi12RHJYdXVKbTFYczd0U2c2Tm8xUVVHanUxeGV0QVIzdkJXcEFNa1I4ci1HSDZTbVR3alljSjNmdlFSdWF5eTJSVzEySWpKSHdJVG5NSjQxYXhiV0FvNThxRko4TVg5Qm1nTUhuTFZXZTFnRTMyOGJkaWF3MUhhU0tLYW5XVTVkVHRnRTJ1dTh1bVBQZHR6blNESS1Ddw?oc=5",
+      "pestel": [
+        "Environmental"
+      ]
+    },
     {
       "id": "569aba3e450a05",
       "cadence": "daily",
@@ -20,7 +92,7 @@
       ]
     },
     {
-      "id": "3318d8d1f27fe7",
+      "id": "f9110852a7625d",
       "cadence": "weekly",
       "theme": "pestel",
       "geography": "Rest of World",
@@ -32,7 +104,7 @@
       "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
       "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
       "source": "Quantisnow",
-      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWXBESXEyS2VmZE9GR1dtdFNiQjBmUTMyQmNmV0tlOTFDOTlyMTB5M1NESlFiTlBHQ3E4N01OMGZNTGFhSUphU0tHbzhVSjFTR0tUTmk0aDI3Ymo2Uk03VlZsb21uY0xiNVRXZG50Z2JaZk5PZ253UEF1TkhoRlZ5cHJnZi1ObGM?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOUU4Ny0tX0IwYzA1b29KOUgzZFVEbUF2a2xmanZzdTFBX1hYMkNnODlDWTNXSG5qdjdlRlFiSVJlZzFfRExqZGJsaUotdnRPN0RUMV8ya0FQd0tJMmM1RXU2aWxHcTFLcXhxWjE1bjhaNUVETXJ3RHpSMGRxc2x4cVM3dWFYMWluOXpRcw?oc=5",
       "pestel": [
         "Environmental"
       ]
@@ -53,7 +125,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOXdERVN1eHZtS0laYXhFWmZvUUNwLW81UUdmQVpMX2p0X0lQbUZHdmg0OVgzRzNBVmRYRklGa08yT203NEF6ZENLQ21hc1RTRnBDdS1zUHRscXlscnpKWEhQRURWYXp4UERSMDlzOEwwQlRmeFN1VDY0bTZ1RWZQVjJKUm5iS2trUE9lbHg5TlllYXlCU2Z6LWFzQVpOU2FGcHh3?oc=5"
     },
     {
-      "id": "a7289dad96e1dd",
+      "id": "cc05c0dca33464",
       "cadence": "weekly",
       "theme": "pestel",
       "geography": "Rest of World",
@@ -64,8 +136,8 @@
       "headline": "Activated Carbon Market to Reach USD 6.6 Billion by 2036 at 5.4% CAGR, Reports Fact.MR",
       "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
       "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "EIN News",
-      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMXpOZXg0YjM4MVlTWHBhOXdDdkU0d3laa2hISEd0U01KMVNIM1B3NTllcWkyYXdURjJwNmk1Y1dHWVg2b19TMXBWRUJLdThaZnpNM3Fnc29RNnZBNjNPdFZaNndibzVnZ2xFQWl3TmEwMExvT3g5LThySWxhZFkzLU82SE0tU0VnM2lYeUlGNlhQYTJXa3QwX0V1WHRqa2Ytclp6MXBJNDN5NDl6d09KM2JOVEJMTE43VE5jeFZPYUNxX3p5?oc=5",
+      "source": "EIN Presswire",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbm9ENENqaFpzYno2Y1NmMmR0T2hTUk82YVNKT21maTFUbXZCckJab1NoRmtHVkpaUDlrMHJmZFVzVGN2VVFQTG5Tb0NEai1raUdpNlMtdmE4eFhmR2w2WnFZWWlaUDhRRjBvRVZROElpdjVCcmNPUGhydE5lckFLSUZzNXBoUXFHUUNhLUVaQzNQSEJoUXR4WUo5N05fdTVsNzNkUjNGS3VSZ1B2X3UtNjZ1dlVHWDJ6MXBEZUJtOG9HUmIyNWRaMVR2MA?oc=5",
       "pestel": [
         "Economic",
         "Environmental"
@@ -1310,73 +1382,6 @@
         "Economic",
         "Environmental"
       ]
-    },
-    {
-      "id": "57ed1bc3801b56",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Innovations & New Launches",
-      "segment": "innovations",
-      "date": "Week 48 · 2026",
-      "published_at": "2026-11-25T15:40:22+00:00",
-      "headline": "AGES unveils 20 African green economy projects seeking $500m investment",
-      "summary": "This development affects the innovations & new launches value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "EnviroNews Nigeria",
-      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOEd1NGNpUUhNQmUyTEFmSzE0UElmYm0tR2pFU0tIcVZrcmI5RFFfZGpacjc0aUJQQ29vN25odmNjelZnN01RMXZ1NW5FSFJROWdPRFRHeUhJakYyVWFtTmliYnEtSlQwQUlSOV9RWEZqdFF6Y0RqUmFRQ0l5LW1RVElnZmNXMlhwVmR3VTllNnVPMDZ5MmRqNllvRmZmb2JHYkxRSlBTdmY?oc=5"
-    },
-    {
-      "id": "dc7bf2859dc459",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Biochar & Activated Carbon",
-      "segment": "biochar",
-      "date": "Week 48 · 2026",
-      "published_at": "2026-11-25T12:21:05+00:00",
-      "headline": "Activated Carbon Filters Market To 2035: Regulatory Push Drives Demand - News and Statistics",
-      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "IndexBox",
-      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQUtva1lhVUFGZDk4Y0E2M0NERGU5ZkFIVE9uOWNkNlBYU2hxeVEtNkJBWlNkcUJieUhUQkJ1TWpCQW80aWd4ODFKVUpNUUlLOWFvYm84ZTZrajhZUU9XSHpRSTNaZmhtNVZUUTlBdEVHdTE0Y1dKZnpOdXhHZ3RFWmJzcmJqdl9jRkZjYW9WSWV6VWJ0VmZiOVhZeEhSamFOajU0eVFweTBfcGlNT3hfTVROOFVUd2tQQXJmbWZHb1JfaGlTOEVFWGJ5cw?oc=5",
-      "pestel": [
-        "Economic",
-        "Environmental"
-      ]
-    },
-    {
-      "id": "7741dd6f524760",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Regenerative Farming",
-      "segment": "regenerative",
-      "date": "Week 48 · 2026",
-      "published_at": "2026-11-25T10:36:43+00:00",
-      "headline": "Two Brothers India Farms releases sustainability report focused on regenerative agriculture and farmer livelihoods",
-      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "AgroSpectrum India",
-      "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORmw0UHNyNnpvcWg2SlpEaFhoYWtQVk53cjVsNll4X2laTUF2aWRCSld2N0dqNmRPRlgteFBlOVpTVDE5REFaNEJ4Ti1qN25OZDJoUFM4UUJYUXVGMWNHSmpkQkQySHZ3SEhFbjQ4THRLSTNRTGJ4SnhxbHhMdnFyZG9yUkxERnF6bm5jbzl5MHlNVW5lMjNBZ3h2MFoxY2FBNUVNZmpXQXQyVGtxenVLMTlXM3FUTnpRUzNvNEJwUl9EakRGREg2UGd1ZmZSWTVvRWZsVlp3ajI4d1Z3bmM5Ry1PLWlyVnZXSWhILU52dDJhLXctRlE?oc=5",
-      "pestel": [
-        "Social"
-      ]
-    },
-    {
-      "id": "e20954440d5428",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Innovations & New Launches",
-      "segment": "innovations",
-      "date": "Week 48 · 2026",
-      "published_at": "2026-11-25T09:00:00+00:00",
-      "headline": "Africa’s Green Economy Summit unveils over $500 million in investment opportunities",
-      "summary": "This development affects the innovations & new launches value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "thenational.co.za",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1dzQ2ZtNHJGRXRvT25iTlR0bDczcFpsam5uSVUtMWxVY2x6VnhoVTY2cmxoMkhXYXRxTjF5SFF2a0V3ZFZwZWlXXzVDS2pJNUhRY3QxM2tpM19xeVdyLVlscFRkV3NRU0FCakNwTDgxaTZ5dlZPRzlVT2t5VHVBZXRMaVMyVFNtdWU0Sl9PNkVPcDlrS2dfRTdHY2hzUzVjYThzZC1UOUJnNVJ2WFQtRjBXZlpQM1I2X1B6czFxR01WNzA?oc=5"
     }
   ]
 }
