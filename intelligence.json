@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-16T14:21:03+00:00",
+  "generated_at": "2026-12-17T09:46:10+00:00",
   "reports": [
+    {
+      "id": "e3113417673f45",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "Week 51 · 2026",
+      "published_at": "2026-12-17T00:31:00+00:00",
+      "headline": "How the India-EU Pact Will Catalyse India’s Next Great Export: Carbon Credits",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "India Narrative",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV0VxaUFZVFBlMXRvM2swZ2p4OHU2bXZiN2pBSzkwNWI2MTJzUjJBY1BXY3lXaER6WWIzbjhwcUJES25KejRweXNLaWtrTnRvN1RtclhmdUhmR3gzVzA1aG53NUpiRk1NODgtM2pjeUdjVDdneHFZUEZVMHhJS2lKRy1hQ2lwTTZrSFhUbWZqaENaa3BDMDhoUWI0WldXOEZObFdObEJJNW9ITU5HQWc1UUgtZW9WQQ?oc=5",
+      "pestel": [
+        "Economic",
+        "Environmental"
+      ]
+    },
     {
       "id": "fae2e36dc48362",
       "cadence": "weekly",
@@ -40,37 +59,22 @@
       ]
     },
     {
-      "id": "0d48e479a77c7d",
+      "id": "16b603d22a8e97",
       "cadence": "weekly",
       "theme": "pestel",
       "geography": "India",
       "sector": "Carbon Credits",
       "segment": "carbon-credits",
       "date": "Week 51 · 2026",
-      "published_at": "2026-12-16T09:05:06+00:00",
+      "published_at": "2026-12-16T04:13:00+00:00",
       "headline": "Resus and Equatic Plan India's First Ocean-Based Carbon Removal and Green Hydrogen Plant at Paradip",
       "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
       "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "India's News.Net",
-      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVDRlcW41b05LRXNXcjc5ZU9ya3Y5U0xXQlRYc0oxSjRmbmU2ZVB3SE43ektEYVBNQXlreE1zMl9oNkpfQnktVHNjcWFZS0VCaE5jNVk5Y0JaSEhyOTdDa213akt2ckZVbnNoMGU2bkxKVVhvNDZxeDdxV0kzR0VwRmlmSlIyLVplVFNMT084eTEyWXZsV1BycC1JMVFQbEtjRGNHSXhQV0RQZXRJOTNTT3pvXy1iM1pNdm9HeFhhTnAtSEVwNC1mVjk4YnhGVnVXLTMxZnpB?oc=5",
+      "source": "www.indiagazette.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbDB0Sng4eUowcXl3ckdRdjRaYW5vS0hleDBhMmNxVTBCN3FlWG1vUWJWcWxLOEtZcjIySE9McnR4NXFOeGc2SGtiYktXSjV6VEpCaUotSW10NG1PSFVfS0VXQ2IxZVVVRWh6WHpNOExCZ3hmN3d5aGVoTVN1TkNwS2xQMGxFYXFlUXRYREJjUWltS2hPemxuTGlNeVpyTlNGWDhoMlloU0RMTVVMTTU3MHA3SzY3ZW1uNzBvbXNCZzEwTnVJLVpKNHVOZjBFeXlKSnZfLTU0RUk?oc=5",
       "pestel": [
         "Environmental"
       ]
-    },
-    {
-      "id": "edf5a9f7054e1e",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Microbial & Biofertilizers",
-      "segment": "microbial",
-      "date": "Week 51 · 2026",
-      "published_at": "2026-12-15T22:05:34+00:00",
-      "headline": "Absolute’s INERA begins commercial sales of biologicals in Kenya",
-      "summary": "This development affects the microbial & biofertilizers value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "AgroSpectrum India",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLTF0bm1JZkZTXzJTWjJVSGZjRTNjMUdRRU04ZGg2dldKVGhYMm5HblBKV1diLWhqWDZUOF9LSkZZbGZudUZsb1Vxa2NoNS1fU1F3a0pGX3Q5eFdwOWplc1ptVXJLOWk4LWZMZnBUYmJjWUNTNGdRVDRiV2FOYmdhTTFLQVJoV1JPeDFzZ1YzVnljNUg4bTE2MWwyUHlwdGxHWHRaT1I5R0w3M1FOdHNFOXlB?oc=5"
     },
     {
       "id": "6333d833647fda",
@@ -178,6 +182,24 @@
       ]
     },
     {
+      "id": "569aba3e450a05",
+      "cadence": "daily",
+      "theme": "innovation",
+      "geography": "India",
+      "sector": "Agri-Products & Agro-Processing",
+      "segment": "agro-processing",
+      "date": "14 Dec 2026",
+      "published_at": "2026-12-14T16:27:00+00:00",
+      "headline": "IT-BHU, I-DAPT Hub & ICAR-IIVR sign MoU to boost agritech innovation",
+      "summary": "This development affects the agri-products & agro-processing value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Assess field performance, unit economics and the route from pilot deployment to repeatable commercial scale.",
+      "source": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWklQTm1VblpJV25HZHY2OG9CNDdySVV0YkJBTnUtUmZ1WVRTUUV2RVpTZjR4WWR1bVV5UFpNN2V4YnExSHdJLVBPY2lKdkZBLURjWXd3UmxCbmZVcW54Ynd1Q0NmX1NWdjhFSU9sYW5jSW1uMGxQcGhtYl9tdXdQNjJCNGNHTERYSUl2XzhGOHlMNGhPSFB0ZWVsaWlnc1d1UmVQQ0R6Q01tYkpUdUxIRmN0YWdFcXdDbTRtOTgtMGZ3R1RDY0Vjb0tfbTdFRndleE9Jb1N4V2vSAd4BQVVfeXFMT2ZlNS1WTGhyMnhUUXpLUGMxOG8yWm1ISW9LcVBLemZ4ak5RcW43SG1fS0pkYWxkUTd4a01ReFo5aDRSczVqY2Z0NURXdFlsNm5jNWhSOEl2aHhrbkpvYjkzZXV1cXdPWV93ZjBuN2Ntc2p6aFZmLVVwWkJ6UnZVVXJxbjVuRUUtaWE4UE9WbFRpSXUzMW10OTBCMHZjdGF6WTMwbU1IYlptNk5kNmx5ZnMyMkY4RGZycllmYW93TmZmQWdzTUVkZnU1T3VILThqWGczX3JZOEdoajB0cGZB?oc=5",
+      "pestel": [
+        "Technological"
+      ]
+    },
+    {
       "id": "f9110852a7625d",
       "cadence": "weekly",
       "theme": "pestel",
@@ -230,7 +252,7 @@
       ]
     },
     {
-      "id": "2178cf1615b33c",
+      "id": "798a4d62370ecf",
       "cadence": "weekly",
       "theme": "pestel",
       "geography": "Rest of World",
@@ -241,8 +263,26 @@
       "headline": "Elridge Energy signs MOU for potential three-year activated carbon supply deal with Chinese buyer",
       "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
       "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "The Edge Malaysia",
-      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TYXIwX053d25xQ0tVRzZTUUtFZG5xQy1QSXlsV1hiOFFwdzRwVE1sYjVDNk5mY1ZjalVOc2NxLVNoMXlKNnNjWE5yV1pNYWpQ?oc=5",
+      "source": "KLSE Screener",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWXZpUHB4MWhpQ1ZFRmtuRERpeGpxRjVhOE5SeXVrYklPdTFVM0hVZnBUajFkVTB5bEdxcmI4Zk1hSXR4Z1VaT1VtUjZIY0IzZGoyVUlfdDVVUDRxWlFJN09HUEJfVjREZDJTcFNlM0JGb2xlZi1tYnJxN09GMlRwQktIanhjbUprZUJ4TDJIZ3hfLVNNQ1NyZ1FBelEzM1dTZk9QRW5NRmZMOXY3bDhzYjhyX29fYktnRTBvRGhZcjBJUnBkQmhUMHBINmhZblB2bW5hakxPTXlhWlNNRF9yOQ?oc=5",
+      "pestel": [
+        "Environmental"
+      ]
+    },
+    {
+      "id": "878dc21d93effa",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Biochar & Activated Carbon",
+      "segment": "biochar",
+      "date": "Week 51 · 2026",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "headline": "Ellah Lakes Partners with Biochar Industrial Group to Monetise Agricultural Waste and Develop Carbon Credit Revenue",
+      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Proshare",
+      "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPVkxWbjgyMjgtMVRDM284STk0TmVBWFFjRXJNdXg2RlMwSGdsUk5sOTVwSWZlb2JHTmkxb2lDdDFDQmNoUkx5SW10RDhhM1NTSGVfMjlMYXE5MDZ5ZTFtVjBTOXhKcG1kVmFUX1JocWdNLVFsazFuMWZGanBFV2pjRFlqUFZuVUN6VnB0WjFINl9EZTN5SGdfcGtPR1BSdENWWTFNZ0paaFd1Vi1aM1kwaElhR1k2RE9fMTh6TjNuOFItbVdkZk1lSnpLWmNzOUxtTzB3SVk1dHN5YUh2aFNTMDdQa2RtNHh4R3RGM3kxd2ZTaDB6dG1vbGQ1OVV3RmY2QmdxeGVHQnI5aTEyR0Y0c21seDNtbG9uTEsw?oc=5",
       "pestel": [
         "Environmental"
       ]
@@ -1347,42 +1387,6 @@
       "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
       "source": "Africa Sustainability Matters",
       "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaTRodDlKZlVVNlNDdXdla1VUQVNLYlhtdjU0Z01YQncwZ0VHUmF6ZmpJam9YZXo2WG1MQkRJZ3hoTXV4eHlkakpSc0lEQ0Z5YmI4cEdVdnlIN1FBdWYwbTlrVnkzYUZVc19sdjR3YnFyLWlTTlZ0NlBpcmpvdktvSjdLel9zdEV3SThHZVZaekVwSDQ1bG9NMURXSnlMYjRwaFpXcUZKaDhEMTNjVkE3Y3VLOExMWUJuaUY2YW1qYzhlOWdDUlE1eDZ5U0tCaEJxamVhN0p3?oc=5"
-    },
-    {
-      "id": "330f506821b3ea",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Carbon Credits",
-      "segment": "carbon-credits",
-      "date": "Week 48 · 2026",
-      "published_at": "2026-11-27T03:18:31+00:00",
-      "headline": "Explainer: Can carbon Credits Make India’s Next-gen Ethanol Commercially Viable?",
-      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Autocar Professional",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUZMQmJpTGYtVEZtYlhuak1sVEVRQTlwM1BMYnloSU1DeFhlQzhKNUd5dTNSMFpXUHZhcmxNWDczSVhHLTdoZjNicE0ybDhuQl9QYkFpQ3FEVDVxdU9PMEg2OVZTek5XamtVOXpieUFWMzdSdW94TFlIaXZYcVg3VV8xZ2VjY1JfX0hfMDJBampheGxRazlYOERlNUxDcmZoOWE5bjZFN3VyMHE4S0tnamxMOVRIcW00MXg00gHDAUFVX3lxTFBVVTFTX1BNS0hlNFlLSGphdXBlTXVWdmtrTmMzSmJRa2tCTDVUWUpaLVJHODRucnRUcjVsemNVblR4UFU1YW5aY2Z4alJMNnZGTkg0MV96eUJ1bVVxampTcjRFOGZkMUdsYWx4aEdLVV9MM29QZ0xrZU9ib3laX0tJLTZlY25YeUhvNUhwT09UWUFrTDd1bFRGSHV3YmRNblBESVdXLWFuT3FuRnZEeldTclVFSE1paENKR0lVOTBhOG9Paw?oc=5",
-      "pestel": [
-        "Environmental"
-      ]
-    },
-    {
-      "id": "0e16227b3e807b",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Permaculture & Agroforestry",
-      "segment": "agroforestry",
-      "date": "Week 48 · 2026",
-      "published_at": "2026-11-26T09:35:49+00:00",
-      "headline": "Survey Reveals UK Citizens Generally Support Agroforestry Alongside Divergent Regional Priorities",
-      "summary": "This development affects the permaculture & agroforestry value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Bioengineer.org",
-      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObkluZ1AwV2k3NHBjdUVaY1pkVTZ4cTFWS0FSN3k1UWN4RTRodFBUSVV0Y3EyX0lOenlNWVpyOEROM04wZXdxSmZBbmxPb1h1WXhSM1ZnUl9rOERWVExPQy1uNWFzbHJjc1NITzk2NEtEXzc2VmVxc1VFRzNhSGUxWThqWGdTTDhSaF9sdWJ2cTQ0aUFuLTVkOWtTY0l1OXp5SHFsUFV0aEZwT2ItRmxyemE1cWRqNVpTLVBUeEw5dw?oc=5",
-      "pestel": [
-        "Environmental"
-      ]
     }
   ]
 }
