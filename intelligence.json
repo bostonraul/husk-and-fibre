@@ -1,6 +1,58 @@
 {
-  "generated_at": "2026-12-17T09:46:10+00:00",
+  "generated_at": "2026-12-18T09:33:15+00:00",
   "reports": [
+    {
+      "id": "e6ee6a1e1329d2",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "Week 51 · 2026",
+      "published_at": "2026-12-18T07:14:07+00:00",
+      "headline": "From Farm Credit to Carbon Markets: Indian Startups Put AI to Work",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "CIOL",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaW5lN3NXYnVISC1tdFlPbk9hYnJSSzdYR25CQmZRU3hPeFhXMTN0MlNKTldtQlJZUENTVE83UzFtZ0p3ZEFiQ1F1emhjUzBZRGk5N01WQ3l1Ung1amF3Q1dWeUQyd3Bwdmh0c3NOaUw5OEJXaGFJZ0dGVm9WNkwxTEdmTnRpMEFWZDNGYWJGemI0bi1UQWd3ZlF4bGlPQ1hMV2FKNG1GONIBpwFBVV95cUxNaW5lN3NXYnVISC1tdFlPbk9hYnJSSzdYR25CQmZRU3hPeFhXMTN0MlNKTldtQlJZUENTVE83UzFtZ0p3ZEFiQ1F1emhjUzBZRGk5N01WQ3l1Ung1amF3Q1dWeUQyd3Bwdmh0c3NOaUw5OEJXaGFJZ0dGVm9WNkwxTEdmTnRpMEFWZDNGYWJGemI0bi1UQWd3ZlF4bGlPQ1hMV2FKNG1GOA?oc=5",
+      "pestel": [
+        "Economic",
+        "Environmental"
+      ]
+    },
+    {
+      "id": "a93a92a46de8d8",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 51 · 2026",
+      "published_at": "2026-12-17T15:24:58+00:00",
+      "headline": "Can APAC turn regenerative agriculture into mainstream business model?",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "AgroSpectrum India",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcy1LZDB3RERNZHU3b1JYcUQ1TTR4NVM1SGJEWWxrVHJDdi1pWC1FVURhZ1dXTHlaQURkTDN3RGNBcVJTdWw5ZnF1ZlBwUUd1aUVjcGtONE9ycGhSbHVSTFZqZ2FldXI0N1dpT1pqYjB3dzhzcHlMaWkzUzJzTWhzTC1SVlpSYWJFT3J6MDZPaFhhOXRXckIzRWlpNTgycXJOM0p5ZEp6UWhZS0tmLVo0ejJKRTFjOU83bm1wUFdlZG5UUQ?oc=5"
+    },
+    {
+      "id": "e5a1fee7ef6076",
+      "cadence": "daily",
+      "theme": "capital",
+      "geography": "India",
+      "sector": "Agri-Products & Agro-Processing",
+      "segment": "agro-processing",
+      "date": "17 Dec 2026",
+      "published_at": "2026-12-17T10:33:40+00:00",
+      "headline": "𝐊𝐞𝐧𝐲𝐚-𝐈𝐧𝐝𝐢𝐚 𝐭𝐫𝐚𝐝𝐞 𝐞𝐲𝐞𝐬 𝐔𝐒𝐃 𝟓 𝐛𝐢𝐥𝐥𝐢𝐨𝐧 𝐭𝐚𝐫𝐠𝐞𝐭 𝐚𝐬 𝐢𝐧𝐯𝐞𝐬𝐭𝐨𝐫𝐬 𝐞𝐱𝐩𝐥𝐨𝐫𝐞 𝐥𝐨𝐜𝐚𝐥 𝐩𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧 Kenya and India are targeting to increase bilateral trade to more than Sh650 billion (USD 5 billio",
+      "summary": "This development affects the agri-products & agro-processing value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Compare the funding structure with project maturity, contracted demand and expected cash-flow timing.",
+      "source": "Facebook",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOE1uNV9LdXllYXdzS2VsS2MtdjNqTnFUOXBFXzJRWVExdGdnUnlqQWxnN01fZE5Cd292ZzJoc3R6OWZ6dEE2Y1BSRmRxQ05OaVZHcjJ0REhrT2xzT3JyeGRWZ0p4eVdweVJ5VXVsQ2dwTWc5cUVQbWxOOEM4dDZSZnNoVU4yWXVscWltQWM3MjViaDFVZFh4ZUM4UDY1T3VJSFFOMzItYndtNC1sbFFjcnNoNjhiRkVBM3BwUVdabDMxaWNhLTFhaDRpVjBUWWVQUDY5YUZVNk1jd2sta2c?oc=5",
+      "pestel": [
+        "Economic"
+      ]
+    },
     {
       "id": "e3113417673f45",
       "cadence": "weekly",
@@ -75,6 +127,21 @@
       "pestel": [
         "Environmental"
       ]
+    },
+    {
+      "id": "edf5a9f7054e1e",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Microbial & Biofertilizers",
+      "segment": "microbial",
+      "date": "Week 51 · 2026",
+      "published_at": "2026-12-15T22:05:34+00:00",
+      "headline": "Absolute’s INERA begins commercial sales of biologicals in Kenya",
+      "summary": "This development affects the microbial & biofertilizers value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "AgroSpectrum India",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLTF0bm1JZkZTXzJTWjJVSGZjRTNjMUdRRU04ZGg2dldKVGhYMm5HblBKV1diLWhqWDZUOF9LSkZZbGZudUZsb1Vxa2NoNS1fU1F3a0pGX3Q5eFdwOWplc1ptVXJLOWk4LWZMZnBUYmJjWUNTNGdRVDRiV2FOYmdhTTFLQVJoV1JPeDFzZ1YzVnljNUg4bTE2MWwyUHlwdGxHWHRaT1I5R0w3M1FOdHNFOXlB?oc=5"
     },
     {
       "id": "6333d833647fda",
@@ -161,6 +228,24 @@
       "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3FlUWNENFZLQnZQUDdSOU5LMmN0NEJiUXVXZHg2UF93MW5lUHJtOEI4V09uaXhMM3YzWWc3emM2WElIeWtaWEpCQ2t1dmV5ZENiTFFFR19oVF96ZnVvbUExd1o2ODhQYXZ6Nlc1cGZSdzBuaGxfSnotQkZOSmhVbkxxUDhEdVZTVWVfUVN2WXkteW9JMDg2ZnFTaENGcnc2UHhONDhKYnVwbmU1bGRpWTZGX3ZuM2tVYnhJc3dCYXc?oc=5",
       "pestel": [
         "Environmental"
+      ]
+    },
+    {
+      "id": "d05a35ac0b1c00",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Biochar & Activated Carbon",
+      "segment": "biochar",
+      "date": "Week 51 · 2026",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "headline": "Biochar Market Valuation to Reach USD 3,909.01 million by 2036",
+      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Precedence Research",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94SVU1ZU02ZXQtYm92Z0czdHB3LUdkVzZmU1VNSk1zSTBjRWNPQW9ab09ldEE4RHF6aDAtYWZtQ2RfcG9uUnVyTEs2dXA3ekhDdWt3bnZWd1FkNTY3blE?oc=5",
+      "pestel": [
+        "Economic"
       ]
     },
     {
@@ -301,6 +386,40 @@
       "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
       "source": "BusinessToday Malaysia",
       "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdi1wTlpXck1JQXA5eDJCcHNWWnV0YzJiUTNYWmVZWmZFTlMwTENYXzZ1OXdCUWNTRS1UZmdmNDhoOVBXdm1FVWFPVmUweXlfNDh1UDN1clJtdUV1NkF4QUNmN2pJQ3pNaTZuaUMxNnBCYUtqMFJJY2oydHNWMjduRDZPM1dFcGQ3UnIwRXhwM3ZnYVdnU2FjQjRxOGQ5cFNkeFUtMTVuS1kzbFZIa1FxMmozSGdNTGUwY0NaaGNrRlc1VV9vRlhpMGs5Qmc?oc=5",
+      "pestel": [
+        "Economic",
+        "Environmental"
+      ]
+    },
+    {
+      "id": "cab20217092294",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Uganda",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 50 · 2026",
+      "published_at": "2026-12-13T11:19:47+00:00",
+      "headline": "Regenerative Agriculture: Could it be a lifeline for drought prone areas?",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "NTV Uganda",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNVVLNVZvVzZlOE96eEMxM19nS2ZlM1lqWDF4bTJpWHpvV1o5c3RIemtlOS1HYm9saE5hQmhaMVFRbFNhWGd5NG5BT3ZfWDk3Wk5lNmxPVjQzYnZhbkd4ZEdkMllmb19jdjhwSGZ1N00tV1ZYZXI4WEh3eHd5ZXJDSnVxTUJRV29CT0dQSkdtc3l3YXdCc1JmLUJn?oc=5"
+    },
+    {
+      "id": "f4a90872676189",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "Week 50 · 2026",
+      "published_at": "2026-12-13T08:00:00+00:00",
+      "headline": "Carbon Market in Russia: Size, Trends and Forecast to 2035",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "IndexBox",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY3AyWC1EYlg2MXZYMFFrdWRhck1SZUEzVGkzU3RGTlF5SklvN1R6VVhoUlgycl9td3FSMFR4eUZPU2JsM2Z6UnZpTkdNcUhSNkZsb2gzajNYeXhYU0h1TjFKd1c3eXcwaVJObXVKRWt6eDdEVFIxWHFlVExmN3ExWllGZGttNm53UFZXdDZVcWZqaGF0dmNIRjdR?oc=5",
       "pestel": [
         "Economic",
         "Environmental"
@@ -1269,124 +1388,6 @@
       "pestel": [
         "Environmental"
       ]
-    },
-    {
-      "id": "26992a5255050d",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Carbon Credits",
-      "segment": "carbon-credits",
-      "date": "Week 49 · 2026",
-      "published_at": "2026-11-30T16:49:57+00:00",
-      "headline": "Timber Carbon Credits Attract Microsoft, JPMorgan and RBC: Is a New Forest Carbon Market Emerging?",
-      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "CarbonCredits.com",
-      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQmJVNWYyN0sxeWp3Q0duQmQzcHVJTlM1dG9SNHNwX2NfWDZ4Q3dHOUJOV1BmYms0dHoycjgtSUFoSFluOTUyMjlfN3lmbVRSTTBQLXVTeVlpMmFEeVpKelRaWVZGbmlpT2gzN3FvbkkwNWNhLTZ3VGZiVmpSVHpja0dtd0xhd3kweWMwMkhGX21QSWZmaWVobWZpYkVBc0h6clBGb2c5UDE1LUhmVXlGSUtRa0o3TVNNMnlad1FLRQ?oc=5",
-      "pestel": [
-        "Economic",
-        "Environmental"
-      ]
-    },
-    {
-      "id": "d2f1feded0560a",
-      "cadence": "daily",
-      "theme": "capital",
-      "geography": "India",
-      "sector": "Agri-Products & Agro-Processing",
-      "segment": "agro-processing",
-      "date": "30 Nov 2026",
-      "published_at": "2026-11-30T10:52:54+00:00",
-      "headline": "7 Agritech Companies in India: Founders, Funding & Business Models",
-      "summary": "This development affects the agri-products & agro-processing value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Compare the funding structure with project maturity, contracted demand and expected cash-flow timing.",
-      "source": "Business Outreach Magazine",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TTE8zdmloNXRraXpfbGl0bnBfVVRvUWxqMXNRUXBfSlpIUTRTcjVRejIwSXdMR0JrekJxWGV3bTB4YU5kRnEwbHl5OC1ZRnpuOWhUdVllcGFTSVE5WnFYTUZmNlJ1cUxYcDN4MA?oc=5"
-    },
-    {
-      "id": "d7cd24e8bdc670",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Agri-Products & Agro-Processing",
-      "segment": "agro-processing",
-      "date": "Week 48 · 2026",
-      "published_at": "2026-11-29T03:39:13+00:00",
-      "headline": "List of 6,033 AgriTech Startups in India & Market Trends (Nov 2026)",
-      "summary": "This development affects the agri-products & agro-processing value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Tracxn",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdGdJYXdKYndvTDJmcTU0SHlYUjZPNUNiUEVfVFNOTU1va2ZWdjNwVnplaU9ucEZnaHhBby1yM1A2dHhVcGo4VVVYdTktQlVyT0MyRWhObE02SmRTc3ViOFVlZTI1NnFOakxVZ3JXZUY5YmNZU3JRTkVLQnJwbVNuSnNfQnZYRncxZmg3VFNEbnRRSzlSWDZlMFNTdmlEMHZXOFBJ?oc=5",
-      "pestel": [
-        "Economic"
-      ]
-    },
-    {
-      "id": "0b792f9db220bb",
-      "cadence": "daily",
-      "theme": "deals",
-      "geography": "Rest of World",
-      "sector": "Biochar & Activated Carbon",
-      "segment": "biochar",
-      "date": "28 Nov 2026",
-      "published_at": "2026-11-28T18:33:13+00:00",
-      "headline": "ABII Expands Indonesia Biochar Carbon Removal Partnerships",
-      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Track counterparties, valuation signals and local market-access advantages created by the transaction.",
-      "source": "Wisevoter",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUVI0dnpXa2dOSmNsNUZlTm1PWTFkMERtRTVSNXZNQU40WTF2anpuckV5TXFHSGttMnA3SzFSZUtKNm1LVWs0WmNCdTNUUkZCSmlYOE54NG40UzIwWWdFSE44RWlLYXlPWk56aU1aVjRWa285aTlsMWJMYW5ZS3RIcGwzNnJFdUI2Nzd1amQ5UHJNZ0E1Nmc?oc=5",
-      "pestel": [
-        "Environmental"
-      ]
-    },
-    {
-      "id": "e865b2a914ff09",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Carbon Credits",
-      "segment": "carbon-credits",
-      "date": "Week 48 · 2026",
-      "published_at": "2026-11-28T15:41:47+00:00",
-      "headline": "PM urges Kamonyi residents to make tree planting a legacy| The New Times",
-      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "The New Times",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmh2QjFHbG1KbzgyTnZmakZqUG5QWmRtSndCX05LbkxJZDdXNVBmWDQzV1Y0c3NnVnpra0wyRXFXbzc1cy1DT01wWEtzQ0ktVmpBa3NkLTlTSENyTVNFN1JnZkFUSHpOYXFkNm1ObXhFbXFhVlJhR09Ndm5jOEwwV1VXNjhfclR1bXJ1Tk9zRG9nd2RleDFzR093ck5sMFhkYnNmcHQ0TkhOQ09JRDliSzZmMmt3SlNmSlJr0gG7AUFVX3lxTE1maHZCMUdsbUpvODJOdmZqRmpQblBaZG1Kd0JfTktuTElkN1c1UGZYNDNXVjRzc2dWemtrTDJFcVdvNzVzLUNPTXBYS3NDSS1WakFrc2QtOVNIQ3JNU0U3UmdmQVRIek5hcWQ2bU5teEVtcWFWUmFHT012bmM4TDBXVVc2OF9yVHVtcnVOT3NEb2d3ZGV4MXNHT3dyTmwwWGRic2ZwdDROSE5DT0lEOWJLNmYya3dKU2ZKUms?oc=5"
-    },
-    {
-      "id": "4995d32ffd0c02",
-      "cadence": "daily",
-      "theme": "innovation",
-      "geography": "Rest of World",
-      "sector": "Permaculture & Agroforestry",
-      "segment": "agroforestry",
-      "date": "27 Nov 2026",
-      "published_at": "2026-11-27T16:43:59+00:00",
-      "headline": "Montserrat Launches Three-Year Agroforestry Project to Strengthen Climate Resilience",
-      "summary": "This development affects the permaculture & agroforestry value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Assess field performance, unit economics and the route from pilot deployment to repeatable commercial scale.",
-      "source": "Discover Montserrat",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQU9zTXdRMVFGUGItSTJwWE05M2hWNERqRlUwSGhFWm9ocWtuOE9wdWpkbXoyaGlaZlFzTzRFcVJORXdyamRGUk9nVFIyZlpmWVZvYUYwaVdqX3cxaTZIVjFZS1lEZ2JSb2ZXX1BmVTRjVGQ3ejNyc1psOG5ZYXBIdW5nRXFPOThFUGQ4bmxZZk9nMWJNemt2SFlHWTg4ZHc0YkhHZ3dCSXZmY25jY3RkeFgweDZ1NDJGWUM1Wg?oc=5",
-      "pestel": [
-        "Environmental"
-      ]
-    },
-    {
-      "id": "b471ad1b34a914",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Innovations & New Launches",
-      "segment": "innovations",
-      "date": "Week 48 · 2026",
-      "published_at": "2026-11-27T12:21:40+00:00",
-      "headline": "Africa’s green economy summit unveils US$500 million investment pipeline across 13 African countries",
-      "summary": "This development affects the innovations & new launches value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Africa Sustainability Matters",
-      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaTRodDlKZlVVNlNDdXdla1VUQVNLYlhtdjU0Z01YQncwZ0VHUmF6ZmpJam9YZXo2WG1MQkRJZ3hoTXV4eHlkakpSc0lEQ0Z5YmI4cEdVdnlIN1FBdWYwbTlrVnkzYUZVc19sdjR3YnFyLWlTTlZ0NlBpcmpvdktvSjdLel9zdEV3SThHZVZaekVwSDQ1bG9NMURXSnlMYjRwaFpXcUZKaDhEMTNjVkE3Y3VLOExMWUJuaUY2YW1qYzhlOWdDUlE1eDZ5U0tCaEJxamVhN0p3?oc=5"
     }
   ]
 }
