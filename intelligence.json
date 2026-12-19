@@ -1,6 +1,62 @@
 {
-  "generated_at": "2026-12-18T09:33:15+00:00",
+  "generated_at": "2026-12-19T09:10:38+00:00",
   "reports": [
+    {
+      "id": "5e15451dd6ed07",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "Week 51 · 2026",
+      "published_at": "2026-12-18T19:50:21+00:00",
+      "headline": "Carbon Credit Prices in 2027: Which Project Types Will Command the Highest Premiums?",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "CarbonCredits.com",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmJEM21FR195Z1Q5dFBsejI4V3BnejNKN2duNVFNRmltV0xoanAtNms2QnBuY05WTkN5eGdQWWF4aGl4QXlDR3FHVHUtMHZtU2gyVEJwNFdIalNqWHR0Y3VSbndGZzFrVWU5aHN1bnlCSVBCUEVadTJCNHBBdGZFanRoZXlYTlhHUUpIUVF6alFldzQ2QjdVMkNocDJUVkktd2hYMGFURHJaRFRRbnc?oc=5",
+      "pestel": [
+        "Economic",
+        "Environmental"
+      ]
+    },
+    {
+      "id": "878dc21d93effa",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Biochar & Activated Carbon",
+      "segment": "biochar",
+      "date": "Week 51 · 2026",
+      "published_at": "2026-12-18T18:02:16+00:00",
+      "headline": "Ellah Lakes Partners with Biochar Industrial Group to Monetise Agricultural Waste and Develop Carbon Credit Revenue",
+      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Proshare",
+      "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPVkxWbjgyMjgtMVRDM284STk0TmVBWFFjRXJNdXg2RlMwSGdsUk5sOTVwSWZlb2JHTmkxb2lDdDFDQmNoUkx5SW10RDhhM1NTSGVfMjlMYXE5MDZ5ZTFtVjBTOXhKcG1kVmFUX1JocWdNLVFsazFuMWZGanBFV2pjRFlqUFZuVUN6VnB0WjFINl9EZTN5SGdfcGtPR1BSdENWWTFNZ0paaFd1Vi1aM1kwaElhR1k2RE9fMTh6TjNuOFItbVdkZk1lSnpLWmNzOUxtTzB3SVk1dHN5YUh2aFNTMDdQa2RtNHh4R3RGM3kxd2ZTaDB6dG1vbGQ1OVV3RmY2QmdxeGVHQnI5aTEyR0Y0c21seDNtbG9uTEsw?oc=5",
+      "pestel": [
+        "Environmental"
+      ]
+    },
+    {
+      "id": "e37f81a7758e0e",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "Week 51 · 2026",
+      "published_at": "2026-12-18T16:49:51+00:00",
+      "headline": "Could India-EU Free Trade Agreement (FTA) Boost India’s Carbon Market?",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "CarbonCredits.com",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGRBdGRQam8wZzE3V2NldWlMSVJ3eDNhdHVsWXdjUjk3Z1ZPeEdNb2VYVXVEXzhtWVR0aVhBeG5ObFprYkVhMVpXalltdlRsMkdwMEgxMkxhUGF4dnhRemNwcDNYTzhMTzZZVjVfVXJ1YzNTNGJOa3dWMzNUWGtKdGJpNE1Udk9veFBqdkRkUlowN0NwT0NsVQ?oc=5",
+      "pestel": [
+        "Economic",
+        "Environmental"
+      ]
+    },
     {
       "id": "e6ee6a1e1329d2",
       "cadence": "weekly",
@@ -19,6 +75,39 @@
         "Economic",
         "Environmental"
       ]
+    },
+    {
+      "id": "03c6b458171627",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "Week 51 · 2026",
+      "published_at": "2026-12-18T00:07:25+00:00",
+      "headline": "Climeworks inks five-year multi-project carbon removal deal with MS Reinsurance",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "BusinessGreen",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2NpbUwzRHp3MHVjd1ZsS3FuQzBDRUM3Q3hELUFyYmxuN3RKbGtzWnM1cmJ5WU9tcUt6Qlpzd3QxLXhVaklBZnE4dkM0VF8wbnNyUVhnZklJRHVCei1rczlNRWp1bEhuY0J0WkdJR1o3VG1BcGhxNExUUXFYUjFmYUVEOGRrbFBRN3lYQjRGOWNxM2UxSUlEM2xjMENVSWxpc0swZnlpU3FwMlE?oc=5",
+      "pestel": [
+        "Environmental"
+      ]
+    },
+    {
+      "id": "507cc221ba6c33",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 51 · 2026",
+      "published_at": "2026-12-17T18:16:07+00:00",
+      "headline": "General Mills, ADM and Walmart Expand Regenerative Agriculture",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "ESG News",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdVJWdE1CRzVnR3hIZ3BMNVo1eDY1d0RaTUd0c05kOEZncEZwUkVxLUVBSExkWFFwLUJGT1RKV0pVMlk0d3JlZ1NydWljSC1lZk9tcXF5X0FNZXJNOXVPX01QQmxaSF9KQ2V6S3JnV1dMRmdXc3EyblM0cDZYR25ocjRB?oc=5"
     },
     {
       "id": "a93a92a46de8d8",
@@ -350,24 +439,6 @@
       "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
       "source": "KLSE Screener",
       "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWXZpUHB4MWhpQ1ZFRmtuRERpeGpxRjVhOE5SeXVrYklPdTFVM0hVZnBUajFkVTB5bEdxcmI4Zk1hSXR4Z1VaT1VtUjZIY0IzZGoyVUlfdDVVUDRxWlFJN09HUEJfVjREZDJTcFNlM0JGb2xlZi1tYnJxN09GMlRwQktIanhjbUprZUJ4TDJIZ3hfLVNNQ1NyZ1FBelEzM1dTZk9QRW5NRmZMOXY3bDhzYjhyX29fYktnRTBvRGhZcjBJUnBkQmhUMHBINmhZblB2bW5hakxPTXlhWlNNRF9yOQ?oc=5",
-      "pestel": [
-        "Environmental"
-      ]
-    },
-    {
-      "id": "878dc21d93effa",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Biochar & Activated Carbon",
-      "segment": "biochar",
-      "date": "Week 51 · 2026",
-      "published_at": "2026-12-14T08:00:00+00:00",
-      "headline": "Ellah Lakes Partners with Biochar Industrial Group to Monetise Agricultural Waste and Develop Carbon Credit Revenue",
-      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Proshare",
-      "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPVkxWbjgyMjgtMVRDM284STk0TmVBWFFjRXJNdXg2RlMwSGdsUk5sOTVwSWZlb2JHTmkxb2lDdDFDQmNoUkx5SW10RDhhM1NTSGVfMjlMYXE5MDZ5ZTFtVjBTOXhKcG1kVmFUX1JocWdNLVFsazFuMWZGanBFV2pjRFlqUFZuVUN6VnB0WjFINl9EZTN5SGdfcGtPR1BSdENWWTFNZ0paaFd1Vi1aM1kwaElhR1k2RE9fMTh6TjNuOFItbVdkZk1lSnpLWmNzOUxtTzB3SVk1dHN5YUh2aFNTMDdQa2RtNHh4R3RGM3kxd2ZTaDB6dG1vbGQ1OVV3RmY2QmdxeGVHQnI5aTEyR0Y0c21seDNtbG9uTEsw?oc=5",
       "pestel": [
         "Environmental"
       ]
@@ -1321,72 +1392,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVHdLbmpDS2gwbUp5dVJfOGNETTYzUklyMWRFWF9TeWV4a1U0N1FreElNaWwwQXVwUm9paVlaSVIyVkppS0xEZm5adHBPSkVIM0ZHajJiTDFKVU9qTllxM1U2NDFtdmxWekJmNGU2OWQ2blpiMDlia182emh5VHNQUUtMR0c4UmktRl85eklRdDZRbE05X1hQNnlkRWE2NXYwbUFuMGhzcHNFUUNINGtwekxvRDhlcUstd0JROQ?oc=5",
       "pestel": [
         "Economic"
-      ]
-    },
-    {
-      "id": "4b9c1a8e6777c1",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Carbon Credits",
-      "segment": "carbon-credits",
-      "date": "Week 49 · 2026",
-      "published_at": "2026-12-02T00:30:00+00:00",
-      "headline": "Exeter researchers devise a new way to measure carbon removal project risk",
-      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Exmouth Journal",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONUJnZ1ZlemlQQktLNzdEMng1dDlRYjZnNlRBbGprTUY4SDBOd2xfejJxLTNpUm1yaGtBNlBNOUFiTXJBNkdxOURfXzAxdjl2TmtydUw5SzJTak9KUC1oN2dVLVZTZlFuTlRtUHhsbjJWNVZxUElnN0tFUklKMHB4LV95T3MxMEJ2cU9NSm5pM3Iwa1g5VzhIbDVaaU5KcG96eUVNamcxRTNCeVJmbVdV?oc=5",
-      "pestel": [
-        "Environmental"
-      ]
-    },
-    {
-      "id": "b3246cb0f1b923",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Agri-Products & Agro-Processing",
-      "segment": "agro-processing",
-      "date": "Week 49 · 2026",
-      "published_at": "2026-12-01T11:35:42+00:00",
-      "headline": "Benin Accelerates Agro-Processing Investment as Soybean and Cashew Value Chains Expand – Expert View by Spherical Insights",
-      "summary": "This development affects the agri-products & agro-processing value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Spherical Insights",
-      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPemhNQWlVanVrQ2RkM2RLMkpEblFWTzVwSlJnR3J3dzJ6dXZycWlEMjJpdUZyZnZlZjdSSzdrS0k0aEJOMXJ4Mk9icTIyNVZQSEdqLURteXd4Q08xUW1mdzV2eHN2NXRZRjlLeXhBX3RITTVXajY4ZzlFQTZJWlV2R2Q0S29rc29XM2tfUXAwUE9GMF9PSkJJbmNLMkt3eVJKY01SMlRaSzNRODhFazB4c2dPLS1Cdy00WjdNOWwyZFZSbHhx?oc=5"
-    },
-    {
-      "id": "7f8200ff01febe",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Agri-Products & Agro-Processing",
-      "segment": "agro-processing",
-      "date": "Week 49 · 2026",
-      "published_at": "2026-12-01T09:55:22+00:00",
-      "headline": "Karasabai set for major agricultural expansion with agro-processing, livestock investments",
-      "summary": "This development affects the agri-products & agro-processing value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Guyana Chronicle",
-      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbmsxb2xSaVViTl9ZeVppaTNydVVEUTdXa2trUXpGUXJKT2JSQWlOaTVYNXFDamppLXVOX3F4Mmdtc1I3WHh4ZFpqSnBKdUxWYmhlajdtenl1TWNEbk15b01UaWdKbEFPZ2Fld3N2OTNwT3lTRGpaRmlKanI3SlQ1dmFGUUxJYmVmc0xZZWlIX2tmbmJ2T1ByQS1iTnYyX2ZWRmhxUzJneVotWEdlaU5qdGtVa0U4M2lKRXE4azJDVWUxTTgxSktzVg?oc=5"
-    },
-    {
-      "id": "b7694f7dda414e",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Regenerative Farming",
-      "segment": "regenerative",
-      "date": "Week 49 · 2026",
-      "published_at": "2026-12-01T07:39:46+00:00",
-      "headline": "Sadhguru’s Save Soil Initiative Wins FICCI Award for Promoting Regenerative Agriculture",
-      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Republic World",
-      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWDRGNGtmVE5KcTNLdC1sR29ZS0llbDdIbXdKaDg5VTZpVWlJazJZY0FCRXc3SVcxN1piMVJjMDkwZTJNVDN4TzFoWnJ2ZzlPWlFiRmI1SldlMlltcmVPRXRsVUJEV1FNVG1BYzJIV1BxUVZIU2MzN0ZFWmRnMHBUalBqSFRvdmNTVWxZLUxuRzh5cjZXdGo5R05EZXJ2TUJQdjVjWS13YVp0bVo3eWxDSDVUZmd5NnZ3eF80aF9GUV9mQXcyY09TZUVoMXdweHlQNTFqdHJJc1RjRVHSAdsBQVVfeXFMT1g0RjRrZlROSnEzS3QtbEdvWUtJZWw3SG13Smg4OVU2aVVpSWsyWWNBQkV3N0lXMTdaYjFSYzA5MGUyTVQzeE8xaFpydmc5T1pRYkZiNUpXZTJZbXJlT0V0bFVCRFdRTVRtQWMySFdQcVFWSFNjMzdGRVpkZzBwVGpQakhUb3ZjU1VsWS1Mbkc4eXI2V3RqOUdORGVydk1CUHY1Y1ktd2FadG1aN3lsQ0g1VGZneTZ2d3hfNGhfRlFfZkF3MmNPU2VFaDF3cHh5UDUxanRySXNUY0VR?oc=5",
-      "pestel": [
-        "Environmental"
       ]
     }
   ]
