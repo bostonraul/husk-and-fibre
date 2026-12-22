@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-21T10:30:39+00:00",
+  "generated_at": "2026-12-22T10:09:42+00:00",
   "reports": [
+    {
+      "id": "dea91e564f9747",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Uganda",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 51 · 2026",
+      "published_at": "2026-12-20T12:18:04+00:00",
+      "headline": "Kayunga Farmers to Benefit from Solar-Powered Irrigation, Regenerative Agriculture Programme",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Nilepost",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQkt4OVVHTi11bWlZQnVVckhpbUgyU2h6UzZYVV9kaXgwLTZmczhVTFE2WWxBVWNyV3daNXZ2clhKNkhfNTZXTS1PVmFaMFRweF9VZ1p1Q2QyamE1V095Z0NMd3dUV2dNNTEtVjlZVXpkMVpneUQxSnRHbDlQSTVUTWlDSDk1ak94dnJwQ1YxajYxTm91SWhqTm5WVjFHdG16c2MtclZQY3YtR096NW9XRldFMWFnUGk3MzhjSlJqMHhvbkdOVkpXaXZhQ3cwd9IB1gFBVV95cUxNaV9wNG1XSGNrSXJQUEhCbVRtR2V5SDR3Z3lPR3hscS16OWVDbkdHVXhkWnl6eEgtdTlCM2F0SEFpOW9RaUxTUUdXYXQ4SFdxd0ZtODBsekVjVWMxaHpjbXJYZDBYZHVGYkQ0UXRacXFWUENORkdLMXAyVFRTelZUQjJReUpaaVFBWGxKVzZhUldETEROVDREUC1lZWpKLThfZTFjNHU0OTJ3U2dyWnExTDhldFh3cmVqcWdWdkZxandJTHFkY1hZUzYxc1UxWngxQkMxTmFB?oc=5",
+      "pestel": [
+        "Social"
+      ]
+    },
     {
       "id": "a53722ca1297ad",
       "cadence": "weekly",
@@ -19,6 +37,21 @@
         "Economic",
         "Environmental"
       ]
+    },
+    {
+      "id": "d6651456b9cfdc",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Innovations & New Launches",
+      "segment": "innovations",
+      "date": "Week 51 · 2026",
+      "published_at": "2026-12-19T05:40:00+00:00",
+      "headline": "MIDENO Unveils FCFA 1.8 Billion 2027 Investment Drive to Boost Farming, Rural Roads",
+      "summary": "This development affects the innovations & new launches value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "www.hilltopvoices.com",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWgxTWtrY2F1N0ZRTmhWcUg5VDNYR3FuSTVhazhSa0dfRTJERjYzczdsN1RmeDZQNzA5WTBVb2ZmMVZEc0FDMHhiaHFkb2l4cmEwTXpIRlh0QTZQTGcxSXkxTGs2QVBaMEE3OTdmNlNfRnRMTDc2cnF6enpuYzF2S3ZfOHk?oc=5"
     },
     {
       "id": "5e15451dd6ed07",
@@ -372,24 +405,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVlhlNmhpaTVGNkhJbWdlcEZyNS1iS3UtN0IyMXpla1owRi12RHJYdXVKbTFYczd0U2c2Tm8xUVVHanUxeGV0QVIzdkJXcEFNa1I4ci1HSDZTbVR3alljSjNmdlFSdWF5eTJSVzEySWpKSHdJVG5NSjQxYXhiV0FvNThxRko4TVg5Qm1nTUhuTFZXZTFnRTMyOGJkaWF3MUhhU0tLYW5XVTVkVHRnRTJ1dTh1bVBQZHR6blNESS1Ddw?oc=5",
       "pestel": [
         "Environmental"
-      ]
-    },
-    {
-      "id": "569aba3e450a05",
-      "cadence": "daily",
-      "theme": "innovation",
-      "geography": "India",
-      "sector": "Agri-Products & Agro-Processing",
-      "segment": "agro-processing",
-      "date": "14 Dec 2026",
-      "published_at": "2026-12-14T16:27:00+00:00",
-      "headline": "IT-BHU, I-DAPT Hub & ICAR-IIVR sign MoU to boost agritech innovation",
-      "summary": "This development affects the agri-products & agro-processing value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Assess field performance, unit economics and the route from pilot deployment to repeatable commercial scale.",
-      "source": "The Times of India",
-      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWklQTm1VblpJV25HZHY2OG9CNDdySVV0YkJBTnUtUmZ1WVRTUUV2RVpTZjR4WWR1bVV5UFpNN2V4YnExSHdJLVBPY2lKdkZBLURjWXd3UmxCbmZVcW54Ynd1Q0NmX1NWdjhFSU9sYW5jSW1uMGxQcGhtYl9tdXdQNjJCNGNHTERYSUl2XzhGOHlMNGhPSFB0ZWVsaWlnc1d1UmVQQ0R6Q01tYkpUdUxIRmN0YWdFcXdDbTRtOTgtMGZ3R1RDY0Vjb0tfbTdFRndleE9Jb1N4V2vSAd4BQVVfeXFMT2ZlNS1WTGhyMnhUUXpLUGMxOG8yWm1ISW9LcVBLemZ4ak5RcW43SG1fS0pkYWxkUTd4a01ReFo5aDRSczVqY2Z0NURXdFlsNm5jNWhSOEl2aHhrbkpvYjkzZXV1cXdPWV93ZjBuN2Ntc2p6aFZmLVVwWkJ6UnZVVXJxbjVuRUUtaWE4UE9WbFRpSXUzMW10OTBCMHZjdGF6WTMwbU1IYlptNk5kNmx5ZnMyMkY4RGZycllmYW93TmZmQWdzTUVkZnU1T3VILThqWGczX3JZOEdoajB0cGZB?oc=5",
-      "pestel": [
-        "Technological"
       ]
     },
     {
@@ -1378,24 +1393,6 @@
       "pestel": [
         "Economic",
         "Environmental"
-      ]
-    },
-    {
-      "id": "07a91203540196",
-      "cadence": "daily",
-      "theme": "innovation",
-      "geography": "Rest of World",
-      "sector": "Agri-Products & Agro-Processing",
-      "segment": "agro-processing",
-      "date": "02 Dec 2026",
-      "published_at": "2026-12-02T06:30:31+00:00",
-      "headline": "South Korea Launches First Smart Farming Roadshow in Argentina to Boost Agritech Exports",
-      "summary": "This development affects the agri-products & agro-processing value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Assess field performance, unit economics and the route from pilot deployment to repeatable commercial scale.",
-      "source": "hellokpop",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVHdLbmpDS2gwbUp5dVJfOGNETTYzUklyMWRFWF9TeWV4a1U0N1FreElNaWwwQXVwUm9paVlaSVIyVkppS0xEZm5adHBPSkVIM0ZHajJiTDFKVU9qTllxM1U2NDFtdmxWekJmNGU2OWQ2blpiMDlia182emh5VHNQUUtMR0c4UmktRl85eklRdDZRbE05X1hQNnlkRWE2NXYwbUFuMGhzcHNFUUNINGtwekxvRDhlcUstd0JROQ?oc=5",
-      "pestel": [
-        "Economic"
       ]
     }
   ]
