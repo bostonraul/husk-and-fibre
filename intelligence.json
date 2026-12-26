@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-25T10:28:10+00:00",
+  "generated_at": "2026-12-26T09:55:10+00:00",
   "reports": [
+    {
+      "id": "7b96ca3c3688da",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 52 · 2026",
+      "published_at": "2026-12-25T04:33:39+00:00",
+      "headline": "India makes first soil carbon payments to farmers in Punjab, Haryana",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "DD News",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNzZISG1nckdnRTE3YURaU1ZnY1N1M0Y5cE9LTldDV1RUcGtGMW5SRVBicEJDLUxTNE96YS0wMURPcHBfVmhVa1hqN2d0XzFQblZtN3ppMW9kY1YxWEhEbzhXVVQyVXhzTDRZeU01STRVbDdHN255QWxwalE4elRNMDNiYXhQeThwQXN5WjE1Z3ZFSGVKUXBxWA?oc=5",
+      "pestel": [
+        "Social",
+        "Environmental"
+      ]
+    },
     {
       "id": "e3672b89d68603",
       "cadence": "weekly",
@@ -709,25 +728,6 @@
       "source": "StockTitan",
       "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWkRhdzQ4alYxUFh0OC1JTVlhWFpQTmZzZVRVNlZBQ0EycXBZdzJ4VUdLeGR5ZkFWR05IZWhmVXRTTU85RkxGTVowZWhLdWdkTFB6a29LbnQ3VVdhZ1NwbU5lSVl3SmFwUWVKMkdsanVmMnpKWjFGaVBsQTdTZXhFOVZGbVZ1NUtUZnhKSENxNjdhQTNmWFJhdkJEOTl6N2YtUjJZdDNoajN2bjJUcklBTHdWbGZmUVJRM0Y1eHlR?oc=5",
       "pestel": [
-        "Environmental"
-      ]
-    },
-    {
-      "id": "7b96ca3c3688da",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Regenerative Farming",
-      "segment": "regenerative",
-      "date": "Week 50 · 2026",
-      "published_at": "2026-12-10T19:46:38+00:00",
-      "headline": "India makes first soil carbon payments to farmers in Punjab, Haryana",
-      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "DD News",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNzZISG1nckdnRTE3YURaU1ZnY1N1M0Y5cE9LTldDV1RUcGtGMW5SRVBicEJDLUxTNE96YS0wMURPcHBfVmhVa1hqN2d0XzFQblZtN3ppMW9kY1YxWEhEbzhXVVQyVXhzTDRZeU01STRVbDdHN255QWxwalE4elRNMDNiYXhQeThwQXN5WjE1Z3ZFSGVKUXBxWA?oc=5",
-      "pestel": [
-        "Social",
         "Environmental"
       ]
     },
