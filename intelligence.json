@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-26T09:55:10+00:00",
+  "generated_at": "2026-12-27T10:14:59+00:00",
   "reports": [
+    {
+      "id": "a446698c931973",
+      "cadence": "daily",
+      "theme": "regulatory",
+      "geography": "India",
+      "sector": "Biochar & Activated Carbon",
+      "segment": "biochar",
+      "date": "27 Dec 2026",
+      "published_at": "2026-12-27T07:33:59+00:00",
+      "headline": "India's Biochar Rules: What Regulatory Recognition Means for Farmers",
+      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Review eligibility, compliance timelines and incentive access before committing capital.",
+      "source": "The Policy Edge",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN3ZrbnNMUzN4VHlITDZyQmtYLWlvTFRWamdlSzdYQnNFbHNCejZsQzlwNHJlcUkwZDJqSEQ3X1lEMEdYOW1va21neEgzT2RuQzBwLWQ4UzVkaUM4M1pQcVVwMFh6d2tkYkJReEVNY3JOQjkwQ3A2ajQyclN0a1Zia0thaE1mSnNLcFVLdEdfa3FQY09qSHlaQ0NB?oc=5",
+      "pestel": [
+        "Social"
+      ]
+    },
     {
       "id": "7b96ca3c3688da",
       "cadence": "weekly",
@@ -75,6 +93,25 @@
       ]
     },
     {
+      "id": "b732dee878c67f",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Uganda",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "Week 52 · 2026",
+      "published_at": "2026-12-22T21:16:33+00:00",
+      "headline": "Museveni Meets EcoNetix Delegation to Explore Uganda’s Carbon Market Potential",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "UG Diplomat",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMlFuZnVET2JIYXc3emZGckpqTENaT0VOenVDb3lWMXRMQU9nME5KeXJnUF9PX0J5azhCS21CRGFtTVhQdU5vd2trTjF0ajgxMU9qWXZqaVBIUFVtanFidTZaallldE1OY1RrME9HbVljcUFsa0lHNDJ0LVQ2cmcwUHRWWXVjYXlHYjk0RkNsdFJTT3MyZzJKVjVKOW9TWHJPSmNobWhaMy15YkVaTHBhR1ZFT3ZjUQ?oc=5",
+      "pestel": [
+        "Economic",
+        "Environmental"
+      ]
+    },
+    {
       "id": "5a71ee1e1bd32d",
       "cadence": "weekly",
       "theme": "pestel",
@@ -88,6 +125,24 @@
       "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
       "source": "Quantum Commodity Intelligence",
       "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRXFEQ3pJLVBXdHE3RWVrOE5MS2hvQjBGUVRqVUltMmlrcDZORHFqVXJieFVwZnhXNHlTT3RjQ3MyLTlMTmZLUm4teXNXNG1MTk9qZkVyRWVIMVlZeDlyek4wQW54UUVsQlBUZHpFWmlScjZKR0o4NnJEd1VweGpYcTByYXd4NG1RelBZRFBwYmNQVDA3MHlSRWlvU0lfT3l0a3A3VUlCT2pEZHpXOWZZV0JOUQ?oc=5"
+    },
+    {
+      "id": "37b522e715e498",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Permaculture & Agroforestry",
+      "segment": "agroforestry",
+      "date": "Week 52 · 2026",
+      "published_at": "2026-12-21T08:53:58+00:00",
+      "headline": "Native coffee agroforestry in the Western Ghats of India maintains higher carbon storage and tree diversity compared to exotic agroforestry",
+      "summary": "This development affects the permaculture & agroforestry value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Landscape Alliance",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mNjJYVDZRMy1QV0xTMWg0M3NwTm1NZUhMWXVhQXVSZGlodUpiLTdRQi13VXBuTHlTVWNmaFV4VjFPaFlMV1FNOTZFbzVnX1NzeUtvV3g1VURMaXowT282aDhVSWYwNGcyZ1Z2YWRHZw?oc=5",
+      "pestel": [
+        "Environmental"
+      ]
     },
     {
       "id": "dea91e564f9747",
@@ -105,25 +160,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQkt4OVVHTi11bWlZQnVVckhpbUgyU2h6UzZYVV9kaXgwLTZmczhVTFE2WWxBVWNyV3daNXZ2clhKNkhfNTZXTS1PVmFaMFRweF9VZ1p1Q2QyamE1V095Z0NMd3dUV2dNNTEtVjlZVXpkMVpneUQxSnRHbDlQSTVUTWlDSDk1ak94dnJwQ1YxajYxTm91SWhqTm5WVjFHdG16c2MtclZQY3YtR096NW9XRldFMWFnUGk3MzhjSlJqMHhvbkdOVkpXaXZhQ3cwd9IB1gFBVV95cUxNaV9wNG1XSGNrSXJQUEhCbVRtR2V5SDR3Z3lPR3hscS16OWVDbkdHVXhkWnl6eEgtdTlCM2F0SEFpOW9RaUxTUUdXYXQ4SFdxd0ZtODBsekVjVWMxaHpjbXJYZDBYZHVGYkQ0UXRacXFWUENORkdLMXAyVFRTelZUQjJReUpaaVFBWGxKVzZhUldETEROVDREUC1lZWpKLThfZTFjNHU0OTJ3U2dyWnExTDhldFh3cmVqcWdWdkZxandJTHFkY1hZUzYxc1UxWngxQkMxTmFB?oc=5",
       "pestel": [
         "Social"
-      ]
-    },
-    {
-      "id": "a53722ca1297ad",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Uganda",
-      "sector": "Carbon Credits",
-      "segment": "carbon-credits",
-      "date": "Week 51 · 2026",
-      "published_at": "2026-12-19T11:04:01+00:00",
-      "headline": "Museveni Meets EcoNetix Delegation to Explore Uganda’s Carbon Market Potential",
-      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "UG Diplomat",
-      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSVJHV2ZhdXVpcmdQZ2tuNy14RE5ZNkNKWXdVTmVFeS1NNU9DVG4xVWtuLUR0ZlI5RHU5aFVBZjlFZmZxX1JiUXhwUndvVnBVQS1peHFuODhxMUVRNTNZZEd5ci16ZnlKRDJXYmRGdmQ3WWRRWDMzVDl2MUtPY0xnNV9Kc01MMkVmdnZ5dW1OZXZ3NWNkczhseEl2WWs3T0VGbGpGZFRRWTFTbWRNZWc?oc=5",
-      "pestel": [
-        "Economic",
-        "Environmental"
       ]
     },
     {
@@ -1362,24 +1398,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYmZmamEtUU1STU54d2RHNnUzYkt4ZHdlVmNYX0o2OHhqYXp3bjI4LW11elBzRVhaejZjQUN0VWFITVJ1Y0xZMW0tNzVjSXRCUTVibzlGd29YVEE4bkJFaTRIdHNjc1FBWE1WejFmbHQydXNaMU9WaHRObnpoNlpMV3FuXzFwZEt4VXdCQQ?oc=5",
       "pestel": [
         "Technological"
-      ]
-    },
-    {
-      "id": "44147e5bfdc233",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Permaculture & Agroforestry",
-      "segment": "agroforestry",
-      "date": "Week 49 · 2026",
-      "published_at": "2026-12-03T03:49:32+00:00",
-      "headline": "Cacao Agroforestry in Ghana",
-      "summary": "This development affects the permaculture & agroforestry value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "UNEP - UN Environment Programme",
-      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbnB3MHUwVGZONHVsNi1zczA5N2VjZ3RwSmRYdE9rM2d3ODc2c0FYZUxFWnFnaG5UckE2VGVFRVE3UURBTXduTEJzTDRnODIxcEFzcmNwS2Q0Y3RvbTJXV3RlVEZQcjFrOGFlR2JtSFRXMnRKUm1VdXdqc0pIU2NtdXVRcGxpOU9pQjZBaThaNXNzd0VJb2tsZDN4TG1mWW0zQnRZVENVRmdmR3lldU16ekVZTUhUSTdBQ3FRcnZn?oc=5",
-      "pestel": [
-        "Environmental"
       ]
     }
   ]
