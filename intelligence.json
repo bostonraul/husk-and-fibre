@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-27T10:14:59+00:00",
+  "generated_at": "2026-12-28T11:26:09+00:00",
   "reports": [
+    {
+      "id": "b3a6696c30cc79",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "Week 53 · 2026",
+      "published_at": "2026-12-28T10:43:00+00:00",
+      "headline": "Borrowing a tool from finance, researchers create a risk score to make carbon removal markets more reliable",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Earth.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb1pYVnB3b3pGYmg2ay02d1ZZeDNBUHZZNHV6TnlvcEZwc05PclQ1bVJ0Wm5jREdqMlhYcDVqdGRrNU8yWlhMaERER1hDT3lxeGFhdGM4UXI2UUxhY2tXd2RGakZiVWthR3F5ZEVjVVI4WUNwak5aX0sxc1ZVeDdIQXota0hjWWpIbXI4YTdzbnFyLUxBN0pjNlB0VkQ0b2M3MGZUOWY0WVZrbEdZRE1UVTVwenhUcjRQUnZNbWUwQ3dZelRjM3lZa1VTWnRqU2dlSmlR?oc=5",
+      "pestel": [
+        "Economic",
+        "Environmental"
+      ]
+    },
+    {
+      "id": "bc17964047bec7",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Biochar & Activated Carbon",
+      "segment": "biochar",
+      "date": "Week 53 · 2026",
+      "published_at": "2026-12-28T09:23:45+00:00",
+      "headline": "Supercapacitor Activated Carbon Market Advancement: Powering",
+      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "openPR.com",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV0tfaDc5MWYxdEt5UTI5ckQ3TG5UR3JWUk9DWG5GQVE1S0c3VkN0YXlxc1RFRHNHWHJ3ekR5WGdlbVJ4SUNUY3QtM3dfaThQVWlkUTdkRmRIU0hUWjZRS21tRGM2Y1l4THFLWExuc05IMWY5QlU4d0FvTXFTaV9kcXdjVlhEc1BZMHd6akNtUTBxMXNZNVdNb1lSYw?oc=5",
+      "pestel": [
+        "Economic",
+        "Environmental"
+      ]
+    },
     {
       "id": "a446698c931973",
       "cadence": "daily",
@@ -70,6 +108,24 @@
       "signal": "Compare the funding structure with project maturity, contracted demand and expected cash-flow timing.",
       "source": "CarbonCredits.com",
       "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ3VBX0ZLS0VrcUhMX0MtR2Zlem81LXRmNDk3Vks5UlBENmxaajJORG1ST3lCTkhadUppTGRnN2NjTlBQa195cUx6ZGZmNE91aVc2NzhEODlBR0xEMDRrcW5zLXBmVzBkMXU1WWRyTkgzVTJGYmpVR3YwbnN2M1U5VEQwM3F6TWdQZHo0VFR2OXVQZjBySHFPVWNYejZSa0JvaFdoWFdFWm5lSk5qV2xoNDAzMmpqY0p1ME5yLQ?oc=5",
+      "pestel": [
+        "Environmental"
+      ]
+    },
+    {
+      "id": "d1fc3b5bad2780",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "Week 52 · 2026",
+      "published_at": "2026-12-23T16:30:34+00:00",
+      "headline": "Carbon Credit Forward Contracts: Why Buyers Are Locking In Future Supply",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "CarbonCredits.com",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLXI3bE05Y3g0bTNyWkxDMjBXYnZwTUw4NzIxU19LSXlfellFc29BbmZuY3kxdEd0dGpZZDFZZXFkazVEM21NaTNtTzNCRW8xamZvd29zak82MndyQlVoc2g3SjRJc2hXam55SXVGa1MxV0pLa2cyYzNnV3ZOUElITVhZb2kxZlhWWGJSTjU2dUVZM1BtanE3RkhHb01ZT2c?oc=5",
       "pestel": [
         "Environmental"
       ]
@@ -1340,64 +1396,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeHdYRVcyTzJfZTNscFJMRWR1TGJmRFNjYTNtRnBURDB3c2lmR1hrUUVEVUhfSmFEZjJCaGhoanhyQ05mZWxubVhCaHRScFd1ZGZrWDBSR1dyUnItV2ZsREgxNUZIeGl6V2llQmtzOWttYTRONXpTY1pRdVBpbkRtQ0RVVHZ1RXBMVHNnbW00a1R1ZnFkYloyUnU4czAxS0swam9WOTlpcWVGT3BONFlOdXFyY2lHMUgydEtyRWw4aFVqR0k?oc=5",
       "pestel": [
         "Social"
-      ]
-    },
-    {
-      "id": "b68ed9f44462c0",
-      "cadence": "daily",
-      "theme": "regulatory",
-      "geography": "India",
-      "sector": "Carbon Credits",
-      "segment": "carbon-credits",
-      "date": "03 Dec 2026",
-      "published_at": "2026-12-03T17:46:21+00:00",
-      "headline": "India's carbon market needs trusted digital rails to build credibility",
-      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Review eligibility, compliance timelines and incentive access before committing capital.",
-      "source": "Business Standard",
-      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSWhZSDh2MUNnWHZYQ3VXZWVJTnNXQWhwMFJWVDZuRUZ5dnJMV1hHRW5GZGZjQmtMQVM3V2R1M3B2dzBzOTlLa2Q0OFdTSlkzV3RmaFo5WVJTTEIyRVdtWDEtTVQyVjZNYktHbnpYZmtlNlNXX2EzaWwtb0VZT0U0RERrRmNBZ01Dcl9haTJ3X3ppWEZEQzdobmNORlEtZmZBQkNhenplRTZOYUxPMGd3b3pHT1RpMEVjMFhpZUVFdEFFV0NmYS1oVmd0SkdXaXBtZjcycFV4RmdSdDNa0gHcAUFVX3lxTE1JaFlIOHYxQ2dYdlhDdVdlZUlOc1dBaHAwUlZUNm5FRnl2ckxXWEdFbkZkZmNCa0xBUzdXZHUzcHZ3MHM5OUtrZDQ4V1NKWTNXdGZoWjlZUlNMQjJFV21YMS1NVDJWNk1iS0duelhma2U2U1dfYTNpbC1vRVlPRTRERGtGY0FnTUNyX2FpMndfemlYRkRDN2huY05GUS1mZkFCQ2F6emVFNk5hTE8wZ3dvekdPVGkwRWMwWGllRUV0QUVXQ2ZhLWhWZ3RKR1dpcG1mNzJwVXhGZ1J0M1o?oc=5",
-      "pestel": [
-        "Economic",
-        "Technological",
-        "Environmental",
-        "Legal"
-      ]
-    },
-    {
-      "id": "ffce4d4dfb9ef3",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Biochar & Activated Carbon",
-      "segment": "biochar",
-      "date": "Week 49 · 2026",
-      "published_at": "2026-12-03T13:22:01+00:00",
-      "headline": "Activated Carbon Catalyst Carrier Market to Grow at 5.6% CAGR,",
-      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "openPR.com",
-      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd04wcEI2SFN5TDhxbGhiTXk2NmdSME1YM3VlaTgtUkc1amE0cjFOSWVqSzR4cTF5Tmk2cm5XbzY0ZkpveVVfS2l2SU9XUVVhdlUzbW0tbWItN2JKcUtKLS03QUQ4SDl1OG81eG5KZzMyRndSRUdiREZ0TjAtYkcteW5WWTBINDlXdkl1WHFqYnZFdEVmM0xiMjFLOWI?oc=5",
-      "pestel": [
-        "Economic",
-        "Environmental"
-      ]
-    },
-    {
-      "id": "b785abb204b356",
-      "cadence": "daily",
-      "theme": "innovation",
-      "geography": "India",
-      "sector": "Bio-Based Materials",
-      "segment": "bbm",
-      "date": "03 Dec 2026",
-      "published_at": "2026-12-03T10:07:47+00:00",
-      "headline": "India emerges as bioplastics innovation powerhouse as global patent filings surge",
-      "summary": "This development affects the bio-based materials value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Assess field performance, unit economics and the route from pilot deployment to repeatable commercial scale.",
-      "source": "Packaging Insights",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYmZmamEtUU1STU54d2RHNnUzYkt4ZHdlVmNYX0o2OHhqYXp3bjI4LW11elBzRVhaejZjQUN0VWFITVJ1Y0xZMW0tNzVjSXRCUTVibzlGd29YVEE4bkJFaTRIdHNjc1FBWE1WejFmbHQydXNaMU9WaHRObnpoNlpMV3FuXzFwZEt4VXdCQQ?oc=5",
-      "pestel": [
-        "Technological"
       ]
     }
   ]
