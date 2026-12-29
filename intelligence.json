@@ -1,6 +1,54 @@
 {
-  "generated_at": "2026-12-28T11:26:09+00:00",
+  "generated_at": "2026-12-29T10:55:34+00:00",
   "reports": [
+    {
+      "id": "df23f8b81fa494",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 53 · 2026",
+      "published_at": "2026-12-29T09:59:37+00:00",
+      "headline": "PepsiCo India & ^delta prize select 10 NGOs for Rs 6.5 Cr regenerative agriculture challenge",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "AgroSpectrum India",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbzdhTzN0dUMzSHlVaU5IVUxFMm1USXBKUnNQYXN1MnNYcXZ5NkpaMC1IT2hSS19tLVNZVkVXUkhtalh2cVhrVmxhUENVM3NGcWpCY1ZyODhLRHFheUI4eTJxZDZCMVRKRmZmOTB0RHlSZ0pFVDdXN0xiVmtaS2dWT0xELVlmaUhoOUlYMVNZbTQ5SmZxbnI5SEl6dlBjaElfNHBmXzJKRDgzbG5nbS1IMmR0dlFKTlg4V1NIUmM0UTUtSk83T0hkaldPU3hSdzI1and2TQ?oc=5"
+    },
+    {
+      "id": "ca2e7239957b9c",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "Week 53 · 2026",
+      "published_at": "2026-12-28T19:00:49+00:00",
+      "headline": "Saudi Arabia Lists Mangrove Projects With 3 Million Tons of Carbon Removal Potential",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "CarbonCredits.com",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hRm1Fa2Z5dlI1SXNmQTU5aFZUU1pUV25HVk5HVi1PSHZDaEpnUXlKTmNKMmFDN2lCRFR5eHRCNnFxWEY4bi1YaUVnSzJxdHZSWUFNaFdPYzc4a1duVHBXeDU1T2lUNVplNWdNQl9qRVdmYy1iWmZKSi1TYw?oc=5",
+      "pestel": [
+        "Environmental"
+      ]
+    },
+    {
+      "id": "6333d833647fda",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 53 · 2026",
+      "published_at": "2026-12-28T13:54:15+00:00",
+      "headline": "Explainer: What is regenerative agriculture and why does India need it?",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "DD News",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejA5TFNMQkhGVW5QXzh4LVdOTHV0bVYySDRRSGV6dUFZNUNVd0o4b3cyaFA1aFpwTGJGQlF0SmhZTmw2cFZqclR0aUZacDlaVkRPSkt1SEF2YkhObUp6MzlDZ0NVeWhHZ1l1a0dSdWV5cTBaay1zTE8zeUZrMnI5WE01MHk1RW9FOVlTZDVHc1haLXp6d3hIcTBhWQ?oc=5"
+    },
     {
       "id": "b3a6696c30cc79",
       "cadence": "weekly",
@@ -433,21 +481,6 @@
       "pestel": [
         "Environmental"
       ]
-    },
-    {
-      "id": "6333d833647fda",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Regenerative Farming",
-      "segment": "regenerative",
-      "date": "Week 51 · 2026",
-      "published_at": "2026-12-15T18:20:20+00:00",
-      "headline": "Explainer: What is regenerative agriculture and why does India need it?",
-      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "DD News",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejA5TFNMQkhGVW5QXzh4LVdOTHV0bVYySDRRSGV6dUFZNUNVd0o4b3cyaFA1aFpwTGJGQlF0SmhZTmw2cFZqclR0aUZacDlaVkRPSkt1SEF2YkhObUp6MzlDZ0NVeWhHZ1l1a0dSdWV5cTBaay1zTE8zeUZrMnI5WE01MHk1RW9FOVlTZDVHc1haLXp6d3hIcTBhWQ?oc=5"
     },
     {
       "id": "3761ad1c085610",
@@ -1150,21 +1183,6 @@
       ]
     },
     {
-      "id": "df23f8b81fa494",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Regenerative Farming",
-      "segment": "regenerative",
-      "date": "Week 50 · 2026",
-      "published_at": "2026-12-07T09:15:45+00:00",
-      "headline": "PepsiCo India & ^delta prize select 10 NGOs for Rs 6.5 Cr regenerative agriculture challenge",
-      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "AgroSpectrum India",
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbzdhTzN0dUMzSHlVaU5IVUxFMm1USXBKUnNQYXN1MnNYcXZ5NkpaMC1IT2hSS19tLVNZVkVXUkhtalh2cVhrVmxhUENVM3NGcWpCY1ZyODhLRHFheUI4eTJxZDZCMVRKRmZmOTB0RHlSZ0pFVDdXN0xiVmtaS2dWT0xELVlmaUhoOUlYMVNZbTQ5SmZxbnI5SEl6dlBjaElfNHBmXzJKRDgzbG5nbS1IMmR0dlFKTlg4V1NIUmM0UTUtSk83T0hkaldPU3hSdzI1and2TQ?oc=5"
-    },
-    {
       "id": "ee8051919385d7",
       "cadence": "weekly",
       "theme": "pestel",
@@ -1378,24 +1396,6 @@
       "pestel": [
         "Economic",
         "Environmental"
-      ]
-    },
-    {
-      "id": "c6bb6c1ed6380a",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Agri-Products & Agro-Processing",
-      "segment": "agro-processing",
-      "date": "Week 49 · 2026",
-      "published_at": "2026-12-04T08:32:32+00:00",
-      "headline": "Farmers’Day26:Agro-processing: The missing link in agricultural transformation and industrialisation agenda",
-      "summary": "This development affects the agri-products & agro-processing value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Business & Financial Times",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeHdYRVcyTzJfZTNscFJMRWR1TGJmRFNjYTNtRnBURDB3c2lmR1hrUUVEVUhfSmFEZjJCaGhoanhyQ05mZWxubVhCaHRScFd1ZGZrWDBSR1dyUnItV2ZsREgxNUZIeGl6V2llQmtzOWttYTRONXpTY1pRdVBpbkRtQ0RVVHZ1RXBMVHNnbW00a1R1ZnFkYloyUnU4czAxS0swam9WOTlpcWVGT3BONFlOdXFyY2lHMUgydEtyRWw4aFVqR0k?oc=5",
-      "pestel": [
-        "Social"
       ]
     }
   ]
