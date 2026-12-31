@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-30T10:42:33+00:00",
+  "generated_at": "2026-12-31T10:51:08+00:00",
   "reports": [
+    {
+      "id": "c4eda70a1d2941",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "Week 53 · 2026",
+      "published_at": "2026-12-31T06:22:46+00:00",
+      "headline": "Nature-Based Carbon Offset Market Size, Share | CAGR of 14.0%",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Market.us",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4UXBKbnk0b1V0dXcwa29MTmdxVm5jcXJkRjlxY2RVSGF0YndfWi1IRU5NbjBGdnoyS01NRklVdnRUd1dRb1hEVUpyLXVEem4tbGNTM0JaRjY0N09CZDZkeEE2UkctQnhDaWZN?oc=5",
+      "pestel": [
+        "Economic",
+        "Environmental"
+      ]
+    },
+    {
+      "id": "b8fdc370106b8f",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "Week 53 · 2026",
+      "published_at": "2026-12-30T17:40:35+00:00",
+      "headline": "Carbon Credit Retirement vs. Issuance: Is the Market Generating More Credits Than Buyers Can Absorb?",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "CarbonCredits.com",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWjMydllwVkhBc205MG05ajVxOE5kOEU0UXVmb3hMSzVlUDA1SGFJRV8taGduQ0VkTXdad2V4M0xiQW9BNHFoUlkyT0p0dkQ4cmt2NUZhaHo0V01vS2VYUWFrYml5TGJkdE5valV3MHFrQmx0RWxvb0RjdU8xZ053NkZxNkZ3UWZYb1A5bVdxSnJqYU5hcERwNVN1Sm9OUQ?oc=5",
+      "pestel": [
+        "Economic",
+        "Environmental"
+      ]
+    },
     {
       "id": "29dc892bfe692d",
       "cadence": "weekly",
@@ -1367,40 +1405,6 @@
       "pestel": [
         "Social"
       ]
-    },
-    {
-      "id": "a0237d40d6cf91",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Regenerative Farming",
-      "segment": "regenerative",
-      "date": "Week 49 · 2026",
-      "published_at": "2026-12-05T10:15:21+00:00",
-      "headline": "Beyond MSP: Soil Health is the Real Income Guarantee for India’s Farmers",
-      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "RuralVoice",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZU5vcDUxZDlnUjdCY3p6eDh3Q3hTMVN6UGw4WUJKbEtVTGhRUnpuQktwWjI4MkIzNUtpOTNUVUtUd09GU1pLVmVXVXlrUTlZTEZGa2RoRHJjNDhVdlhBMnZ3bFNibW5BQ3R2aklENDI4cmtTSUZFNzVIcy01RElSNmh4SkNXbDZXV3hpMmdLaTlYcDJKbjFHMi1PVkN4NGFSNXR4Ujd5UDI0TTdEQm1oYlVB0gGyAUFVX3lxTE1lTm9wNTFkOWdSN0Jjenp4OHdDeFMxU3pQbDhZQkpsS1VMaFFSem5CS3BaMjgyQjM1S2k5M1RVS1R3T0ZTWktWZVdVeWtROVlMRkZrZGhEcmM0OFV2WEEydndsU2JtbkFDdHZqSUQ0Mjhya1NJRkU3NUhzLTVESVI2aHhKQ1dsNldXeGkyZ0tpOVhwMkpuMUcyLU9WQ3g0YVI1dHhSN3lQMjRNN0RCbWhiVUE?oc=5",
-      "pestel": [
-        "Social",
-        "Environmental"
-      ]
-    },
-    {
-      "id": "872c7160736c04",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Regenerative Farming",
-      "segment": "regenerative",
-      "date": "Week 49 · 2026",
-      "published_at": "2026-12-05T05:05:36+00:00",
-      "headline": "WWF-India receives Prof. Rattan Lal Award for Excellence in Regenerative Agriculture",
-      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "WWF India",
-      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS3VXTUFwTl8yLUNtTEFVT2UtQU1fMWdBWTZncWhYMGtyN280LWpYR211b2Y1alIwV1lpbXNsNk1OQVU5U3dpbEtEVHFpNmxCMEQwRnlxbUJnRHVneWpGRGppRDQ2dzhLcklGVG9pX0lSaGdxbThfYmE1ZG52SE5TdFRMb1lVTm9rVnFkbEtRaVZsbUFNVk1CMlNMM2RMZC1hQ3pnU1pKUjdENUpuU1JSWEJzcktqUQ?oc=5"
     }
   ]
 }
