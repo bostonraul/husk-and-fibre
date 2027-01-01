@@ -1,6 +1,54 @@
 {
-  "generated_at": "2026-12-31T10:51:08+00:00",
+  "generated_at": "2027-01-01T11:00:24+00:00",
   "reports": [
+    {
+      "id": "3e3044ddd96233",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 53 · 2027",
+      "published_at": "2027-01-01T04:34:21+00:00",
+      "headline": "Regenerative agriculture needs economic case, not just environmental promise",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "AgroSpectrum India",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ0NHM2xCMEdHMlpSaXJKazhET2NSSk9BVEFQOGktUzliY0pPaHo3SHE5ajBSU1gwOHdoTTR2cENfeXBBXzQyWDFpV21hUV9JSTZONVRxazJxeGZ3dE53eVVQTkl0bEFnb2pkbnVRYl9hZ2VhbHRTaEdybHV5SG00WWpfNUtxbUFxZkVGU1hiSXczN01OQVFZOXdqbG40a0ZkTUlLRGQ1NGVfM0EzYVBtQUFWdFZwYTYwS0pRazMwV2tGMmIwY2VJSjNR?oc=5"
+    },
+    {
+      "id": "6333d833647fda",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 53 · 2026",
+      "published_at": "2026-12-31T18:33:53+00:00",
+      "headline": "Explainer: What is regenerative agriculture and why does India need it?",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "DD News",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejA5TFNMQkhGVW5QXzh4LVdOTHV0bVYySDRRSGV6dUFZNUNVd0o4b3cyaFA1aFpwTGJGQlF0SmhZTmw2cFZqclR0aUZacDlaVkRPSkt1SEF2YkhObUp6MzlDZ0NVeWhHZ1l1a0dSdWV5cTBaay1zTE8zeUZrMnI5WE01MHk1RW9FOVlTZDVHc1haLXp6d3hIcTBhWQ?oc=5"
+    },
+    {
+      "id": "737c9a89c7b022",
+      "cadence": "daily",
+      "theme": "regulatory",
+      "geography": "Rest of World",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "31 Dec 2026",
+      "published_at": "2026-12-31T13:05:30+00:00",
+      "headline": "White House MAHA Initiative Drives Major Shift in Biofuel Tax Incentives, Regenerative Agriculture, and Pesticide Regulations",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Review eligibility, compliance timelines and incentive access before committing capital.",
+      "source": "Oklahoma Farm Report",
+      "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNS3hqVElkWS15clVfbE91M2xkU2xleElnNTJ0MVhObjhBS0poNHFKaFBrTUdmMllVbEthbU9OTW00RUdVa3ZHVzU0WWI3SGxwR0F5UVNwcktMbEI4a1hxWlBfb0FUbFhFa1VRZzNaN3FTYThUTFpDRGJQWDVLTXUwWnJHOUtBOTZsV0NfRUJWLWtUWjlyQ2dvQW4wSjhuYUo0djkwbVpaNlhtT1MyYTBHbW80cXFEYl9FT2pJR1pKbmdhbHFvQjEwU2ZwZ2hlWDdxQjJmWXAzSnJjV3Zza1ZxVGQwZzdQUFRJUERyeFRpXzFVdVh2ZHB2NVI5Vm5ZUHdWTVRPUA?oc=5",
+      "pestel": [
+        "Legal"
+      ]
+    },
     {
       "id": "c4eda70a1d2941",
       "cadence": "weekly",
@@ -111,21 +159,6 @@
       ]
     },
     {
-      "id": "a93a92a46de8d8",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Regenerative Farming",
-      "segment": "regenerative",
-      "date": "Week 53 · 2026",
-      "published_at": "2026-12-29T12:15:31+00:00",
-      "headline": "Can APAC turn regenerative agriculture into mainstream business model?",
-      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "AgroSpectrum India",
-      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcy1LZDB3RERNZHU3b1JYcUQ1TTR4NVM1SGJEWWxrVHJDdi1pWC1FVURhZ1dXTHlaQURkTDN3RGNBcVJTdWw5ZnF1ZlBwUUd1aUVjcGtONE9ycGhSbHVSTFZqZ2FldXI0N1dpT1pqYjB3dzhzcHlMaWkzUzJzTWhzTC1SVlpSYWJFT3J6MDZPaFhhOXRXckIzRWlpNTgycXJOM0p5ZEp6UWhZS0tmLVo0ejJKRTFjOU83bm1wUFdlZG5UUQ?oc=5"
-    },
-    {
       "id": "df23f8b81fa494",
       "cadence": "weekly",
       "theme": "pestel",
@@ -157,21 +190,6 @@
       "pestel": [
         "Environmental"
       ]
-    },
-    {
-      "id": "6333d833647fda",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Regenerative Farming",
-      "segment": "regenerative",
-      "date": "Week 53 · 2026",
-      "published_at": "2026-12-28T13:54:15+00:00",
-      "headline": "Explainer: What is regenerative agriculture and why does India need it?",
-      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "DD News",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejA5TFNMQkhGVW5QXzh4LVdOTHV0bVYySDRRSGV6dUFZNUNVd0o4b3cyaFA1aFpwTGJGQlF0SmhZTmw2cFZqclR0aUZacDlaVkRPSkt1SEF2YkhObUp6MzlDZ0NVeWhHZ1l1a0dSdWV5cTBaay1zTE8zeUZrMnI5WE01MHk1RW9FOVlTZDVHc1haLXp6d3hIcTBhWQ?oc=5"
     },
     {
       "id": "b3a6696c30cc79",
@@ -1386,24 +1404,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ3oyek9BV1kzcTZra0JSQ2FZeWpzbWJaMWdwZ2E4eTQ3aHljZ1l6bjBjaEhTOXpDeHpTeTY2bURYbDZpTlVuU0xyeTRvZ19ScENoSUM0SURrTWpoTlloeFZBZVdxTUQ3THdnNDhDRk0zR2lNWVVuV2hOM2ZzaS1tTjJrdVhNdWVmMW1sNmxmWnhCVVhraEotV1VpazUzRVFuRFNLMngwY0hhUmpZUXBFOHB1ZlZYOW1qcTZQbC1BMWY4aDFFMTU4aW0tRldtTk1kRFZMdk9ISGxVcUZTbW9XMzRFcUvSAeoBQVVfeXFMUENZRTdJdFZJV1RyNC13QVNFWE1rUHR5blNwT0RUVXF5dDh1M3hjTzF4LVVibzVSbE5YNGxMajhOVEs1UkFsWDR0ay1BQzVQVG04QlZxTzAzdzN1UXpBS01yc3F0eGMwY043dzNPbEhrVHJZNnNRSkxteVpNcC1ya3dqVFA3eV9IdHRGUFo3X0VSeWpnWEw3c0FhMU9Fcnk5RVVVWjl3bDkta2FubDc3RmlzbHAxS2xmRFNEbHloOTFjRFNtb0NKX2ZPaEVwSGhjWUJFZEhnX05JZnFSWndFMGJiSkJlR2MzalVn?oc=5",
       "pestel": [
         "Environmental"
-      ]
-    },
-    {
-      "id": "24f88a00da09a2",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "Rest of World",
-      "sector": "Regenerative Farming",
-      "segment": "regenerative",
-      "date": "Week 49 · 2026",
-      "published_at": "2026-12-05T21:52:36+00:00",
-      "headline": "Nestlé Expands Regenerative Agriculture Programme To 20,000 Farmers",
-      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "News Agency of Nigeria",
-      "source_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBIenhrVHRlcWVpb241ZERmWTROM1BWNDhxQ09BMG90b0hYNEVoWGItazhvU1k0Q2FnaHRnZ2MteG5uRG8?oc=5",
-      "pestel": [
-        "Social"
       ]
     }
   ]
