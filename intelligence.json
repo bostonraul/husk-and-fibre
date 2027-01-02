@@ -1,6 +1,55 @@
 {
-  "generated_at": "2027-01-01T11:00:24+00:00",
+  "generated_at": "2027-01-02T10:19:41+00:00",
   "reports": [
+    {
+      "id": "48c09b6a62c957",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "Rest of World",
+      "sector": "Regenerative Farming",
+      "segment": "regenerative",
+      "date": "Week 53 · 2027",
+      "published_at": "2027-01-02T02:52:53+00:00",
+      "headline": "FACA Supports USDA's Announcement on Increased Investment for Regenerative Agriculture",
+      "summary": "This development affects the regenerative farming value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Oklahoma Farm Report",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS0l1SnVXUEthakdlY1c5QnhiWVBJa2FsMXVlbHp1WTFOUG1yOVU3YzluYjZsaFVualYtWjByRlN1N3hTQjdtZXhWOXJuYk9KdjNoTF9meDlzNmlJS3RtWW1oRWtWbGtRaTY0YWI0T3ZNU205ZlBuenlUelYwZ2Z6ZlBjYkVrX00xLVNvOW4xLWhqY3FuVUtRMG1OX3JjUDJhb3RfTWx4ZDRHdkVZZ20wWjd5a1h2U1R1WkJvT1V5TjZSTGUwQnRHY01MTVlodFRET1E?oc=5"
+    },
+    {
+      "id": "f4cfca487e7590",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Agri-Products & Agro-Processing",
+      "segment": "agro-processing",
+      "date": "Week 53 · 2027",
+      "published_at": "2027-01-01T18:18:17+00:00",
+      "headline": "Maharashtra to promote agro-processing businesses",
+      "summary": "This development affects the agri-products & agro-processing value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Projects Today",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYVl6cFo3cDQ0cWo1c0xvMV9RODJob0pwbWJ6TkFSTk5FQTZyX0JxVmEtOU02eDRYaXJlZFV1aHhjY0lOQjJ4R0owTVVBc3VSWGtrLUQ0NDhqbmFlaDVZQVgtOTVibGtmRE5JUFFyejEzekdnUXphSVdjN1NpN2s1aE1uRWpwd2dCdXk3aHhHckY?oc=5"
+    },
+    {
+      "id": "0c03023e861b1b",
+      "cadence": "daily",
+      "theme": "regulatory",
+      "geography": "Uganda",
+      "sector": "Carbon Credits",
+      "segment": "carbon-credits",
+      "date": "01 Jan 2027",
+      "published_at": "2027-01-01T17:31:50+00:00",
+      "headline": "CarbonxMarket Franchisee territorial Chief Calls for Mandatory Carbon Offsetting in Uganda and urges URA to Prepare for Carbon Tax Enforcement",
+      "summary": "This development affects the carbon credits value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Review eligibility, compliance timelines and incentive access before committing capital.",
+      "source": "PML Daily",
+      "source_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONkxfcUV6OTFiYm83bUlHcXZDX0tfLUR2eGtDeFhBS3c3ZGpjdlU1cnlhc2VaOU1uZUhGOWJsdzV3aS1vd3ZpWXg1ejdSaDhUZUNmR29xM0ZabDYzOGRFeV9POW9uRkxiT21KRkRpQmlBUG5wQnVzTFpYRzdpQ19WRC1zMm4wU1FqTzJoR29mTXVKRVllSnJ6OUd3Y21MbUwzUkZCaFoyX1YxMkJZekVkblREMzU4RGk4ZzViNmlfVjY5Y3hqSjBYdk5DSzA5UXlkU0taS2l2S1U0XzB1VkJ5UjliTTYwaUJaUWRFdWdYb21VTXl3SlNtR3czNGlGMUNobHVfUk1jN25aVExXbnc?oc=5",
+      "pestel": [
+        "Economic",
+        "Environmental"
+      ]
+    },
     {
       "id": "3e3044ddd96233",
       "cadence": "weekly",
@@ -156,6 +205,24 @@
       "pestel": [
         "Economic",
         "Environmental"
+      ]
+    },
+    {
+      "id": "d7cd24e8bdc670",
+      "cadence": "weekly",
+      "theme": "pestel",
+      "geography": "India",
+      "sector": "Agri-Products & Agro-Processing",
+      "segment": "agro-processing",
+      "date": "Week 53 · 2026",
+      "published_at": "2026-12-29T14:06:35+00:00",
+      "headline": "List of 6,101 AgriTech Startups in India & Market Trends (Dec 2026)",
+      "summary": "This development affects the agri-products & agro-processing value chain. Open the original report for transaction details, timing and named counterparties.",
+      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
+      "source": "Tracxn",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdGdJYXdKYndvTDJmcTU0SHlYUjZPNUNiUEVfVFNOTU1va2ZWdjNwVnplaU9ucEZnaHhBby1yM1A2dHhVcGo4VVVYdTktQlVyT0MyRWhObE02SmRTc3ViOFVlZTI1NnFOakxVZ3JXZUY5YmNZU3JRTkVLQnJwbVNuSnNfQnZYRncxZmg3VFNEbnRRSzlSWDZlMFNTdmlEMHZXOFBJ?oc=5",
+      "pestel": [
+        "Economic"
       ]
     },
     {
@@ -1340,69 +1407,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUxnMUkySmswRWV0QzBQUFZTd1ltbC1fbW9PazVIR01STlZSNzN3djMxY3RUR1plTWZSemdYRkpHNU1qR0Y1VW1tZHk3aFI1ZDF6eHY1dFZSRVpheTVPLXBLRHFVamxHRGQ4N2tDVUE1aS1FalJuQzBhMkp1S0tDcXJlaFJONWg2dlhzeG5MQW1KR2lpQ0hBRzFMNVhvT2RsWmc2Mmw4SjZWS2JTWGxaUlZLTVc?oc=5",
       "pestel": [
         "Economic",
-        "Environmental"
-      ]
-    },
-    {
-      "id": "ee8051919385d7",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Biochar & Activated Carbon",
-      "segment": "biochar",
-      "date": "Week 50 · 2026",
-      "published_at": "2026-12-07T08:23:20+00:00",
-      "headline": "Himachal Gets India’s First Indigenous Biochar Plant Today",
-      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "The Avenue Mail",
-      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNHE3Z1E1T0RCbDQ5OUZOczZyV1ZpclNJTktERncyeE5MV3k4R01RYmQ5cVpDZXVnS2wxRHBxd0laNVR2YVYtdHkzd010RlBCQl8xS285OW1HQ2s2QVlMeFlSUnNmU2NLMEhzUk8wT2FGaTBTaC1FNVFHMUYxNXRoeTVUcEZDWEV0dVI4LTR3?oc=5"
-    },
-    {
-      "id": "ecb382a1fdf84c",
-      "cadence": "daily",
-      "theme": "capital",
-      "geography": "Rest of World",
-      "sector": "Microbial & Biofertilizers",
-      "segment": "microbial",
-      "date": "07 Dec 2026",
-      "published_at": "2026-12-07T08:00:00+00:00",
-      "headline": "Biologicals in Agriculture: Types, Rules and Funding",
-      "summary": "This development affects the microbial & biofertilizers value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Compare the funding structure with project maturity, contracted demand and expected cash-flow timing.",
-      "source": "iGrow News",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IakhPakVYUVdIek5kZVlzX2lDaVpxRGZWTlhqSFNPbG1iRjYwb1c2Rkxma0lxSmVCUVFoYUNoQmlhdFh2WUVtTWg2ajNDV0p6eEpFRmRGeW1OZ2huNVE?oc=5"
-    },
-    {
-      "id": "650971773c6f31",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Biochar & Activated Carbon",
-      "segment": "biochar",
-      "date": "Week 50 · 2026",
-      "published_at": "2026-12-07T07:35:30+00:00",
-      "headline": "India’s first indigenous biochar plant coming up in Himachal Pradesh",
-      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Telangana Today",
-      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuLWUtRndKRXFPWmlLV0ktbVF6Wmx3dEJJNGFTRHhrdzNWVm5zcjU2M2R4MktEVVdzcC1KS1dnWVVVUy1JdFlqemFBZVdrSm5QWl8tM2V0ZHJGMXB4ZVRvY01xb2N1WUtsYlo3R0tSN3FSb09udjhV?oc=5"
-    },
-    {
-      "id": "218513e6a5cd08",
-      "cadence": "weekly",
-      "theme": "pestel",
-      "geography": "India",
-      "sector": "Biochar & Activated Carbon",
-      "segment": "biochar",
-      "date": "Week 50 · 2026",
-      "published_at": "2026-12-07T06:44:15+00:00",
-      "headline": "From Forest Waste To Climate Wealth, India’s First Indigenous Biochar Plant To Manage 13.5 Million Tonnes Of",
-      "summary": "This development affects the biochar & activated carbon value chain. Open the original report for transaction details, timing and named counterparties.",
-      "signal": "Monitor the development for changes to demand, operating risk, market access and investment timing.",
-      "source": "Free Press Journal",
-      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ3oyek9BV1kzcTZra0JSQ2FZeWpzbWJaMWdwZ2E4eTQ3aHljZ1l6bjBjaEhTOXpDeHpTeTY2bURYbDZpTlVuU0xyeTRvZ19ScENoSUM0SURrTWpoTlloeFZBZVdxTUQ3THdnNDhDRk0zR2lNWVVuV2hOM2ZzaS1tTjJrdVhNdWVmMW1sNmxmWnhCVVhraEotV1VpazUzRVFuRFNLMngwY0hhUmpZUXBFOHB1ZlZYOW1qcTZQbC1BMWY4aDFFMTU4aW0tRldtTk1kRFZMdk9ISGxVcUZTbW9XMzRFcUvSAeoBQVVfeXFMUENZRTdJdFZJV1RyNC13QVNFWE1rUHR5blNwT0RUVXF5dDh1M3hjTzF4LVVibzVSbE5YNGxMajhOVEs1UkFsWDR0ay1BQzVQVG04QlZxTzAzdzN1UXpBS01yc3F0eGMwY043dzNPbEhrVHJZNnNRSkxteVpNcC1ya3dqVFA3eV9IdHRGUFo3X0VSeWpnWEw3c0FhMU9Fcnk5RVVVWjl3bDkta2FubDc3RmlzbHAxS2xmRFNEbHloOTFjRFNtb0NKX2ZPaEVwSGhjWUJFZEhnX05JZnFSWndFMGJiSkJlR2MzalVn?oc=5",
-      "pestel": [
         "Environmental"
       ]
     }
